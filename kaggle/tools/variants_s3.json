@@ -1,0 +1,32 @@
+[
+ {
+  "name": "ng4",
+  "serve_args": "--preset 8b",
+  "benches": [
+   "lg:S3"
+  ]
+ },
+ {
+  "name": "ng8",
+  "serve_args": "--preset 8b --spec-json '{\"method\": \"ngram_gpu\", \"num_speculative_tokens\": 8, \"num_speculative_tokens_per_batch_size\": [[1, 1, 8], [2, 4096, 0]], \"prompt_lookup_min\": 2, \"prompt_lookup_max\": 8}'",
+  "benches": [
+   "lg:S3"
+  ]
+ },
+ {
+  "name": "ng6",
+  "serve_args": "--preset 8b --spec-json '{\"method\": \"ngram_gpu\", \"num_speculative_tokens\": 6, \"num_speculative_tokens_per_batch_size\": [[1, 1, 6], [2, 4096, 0]], \"prompt_lookup_min\": 2, \"prompt_lookup_max\": 6}'",
+  "benches": [
+   "lg:S3"
+  ]
+ },
+ {
+  "name": "sfx",
+  "pre": "pip install -q arctic-inference 2>&1 | tail -2; pip list 2>/dev/null | grep -i arctic",
+  "serve_args": "--preset 8b --spec-json '{\"method\": \"suffix\", \"num_speculative_tokens\": 16, \"num_speculative_tokens_per_batch_size\": [[1, 1, 16], [2, 4096, 0]]}'",
+  "benches": [
+   "lg:S3",
+   "quality"
+  ]
+ }
+]

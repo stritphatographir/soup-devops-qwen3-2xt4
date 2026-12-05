@@ -1,0 +1,24 @@
+[{"stream_name":"stderr","time":10.354656333,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":136.487396061,"data":"\rFetching 13 files:   0%|          | 0/13 [00:00\u003c?, ?it/s]\rFetching 13 files:   8%|▊         | 1/13 [00:00\u003c00:01,  9.23it/s]\rFetching 13 files:  23%|██▎       | 3/13 [00:00\u003c00:00, 14.76it/s]\rFetching 13 files:  31%|███       | 4/13 [00:19\u003c00:00, 14.76it/s]\rFetching 13 files:  38%|███▊      | 5/13 [00:45\u003c01:33, 11.69s/it]\rFetching 13 files:  54%|█████▍    | 7/13 [01:16\u003c01:19, 13.25s/it]\rFetching 13 files:  62%|██████▏   | 8/13 [01:29\u003c01:06, 13.22s/it]\rFetching 13 files:  69%|██████▉   | 9/13 [01:29\u003c00:39,  9.96s/it]\rFetching 13 files:  85%|████████▍ | 11/13 [01:35\u003c00:14,  7.10s/it]\rFetching 13 files:  92%|█████████▏| 12/13 [01:35\u003c00:05,  5.50s/it]\rFetching 13 files: 100%|██████████| 13/13 [01:35\u003c00:00,  7.38s/it]\n"}
+,{"stream_name":"stdout","time":179.216727569,"data":"Wrote int8-00.safetensors from model-00001-of-00005.safetensors\n"}
+,{"stream_name":"stdout","time":208.412009008,"data":"Wrote int8-01.safetensors from model-00002-of-00005.safetensors\n"}
+,{"stream_name":"stdout","time":229.954654062,"data":"Wrote int8-02.safetensors from model-00003-of-00005.safetensors\n"}
+,{"stream_name":"stdout","time":255.72965462,"data":"Wrote int8-03.safetensors from model-00004-of-00005.safetensors\n"}
+,{"stream_name":"stdout","time":265.847749535,"data":"Wrote int8-04.safetensors from model-00005-of-00005.safetensors\n"}
+,{"stream_name":"stdout","time":265.948699232,"data":"Tensor payload: 6681815040 bytes\n"}
+,{"stream_name":"stdout","time":303.893556883,"data":"Independent body tensor manifest: {'tensor_count': 903, 'tensor_bytes': 6681815040, 'sha256': '58eb67279b4c17a2cbbb3119b9966ae3896a2a63805bae888a2d8b7c2f5be4ab'}\n"}
+,{"stream_name":"stdout","time":329.18769311,"data":"{\n"}
+,{"stream_name":"stdout","time":329.187777778,"data":"  \"relative_rmse\": 0.006414739486280628,\n"}
+,{"stream_name":"stdout","time":329.187787743,"data":"  \"minmax_relative_rmse\": 0.006484347389302511,\n"}
+,{"stream_name":"stdout","time":329.187794231,"data":"  \"input_head_bytes\": 1244659712,\n"}
+,{"stream_name":"stdout","time":329.187799612,"data":"  \"output_head_bytes\": 636915712,\n"}
+,{"stream_name":"stdout","time":329.187804641,"data":"  \"weight_and_scale_bytes_per_rank\": 316026880\n"}
+,{"stream_name":"stdout","time":329.187809658,"data":"}\n"}
+,{"stream_name":"stdout","time":331.82653719,"data":"Independent W8 output head passed: {'tensor_count': 3, 'tensor_bytes': 636915712, 'sha256': '1fc8a8098c822459d491cebdaa7b5f9eb5cdc1fe2edfb2109904ab8ab33031f6'}\n"}
+,{"stream_name":"stderr","time":335.865119578,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":335.865223982,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":336.366244679,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":336.366382295,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":337.604186497,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":339.378484764,"data":"[NbConvertApp] Writing 340381 bytes to __results__.html\n"}
+]

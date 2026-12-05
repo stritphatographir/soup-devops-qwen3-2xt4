@@ -1,0 +1,44 @@
+{
+  "match": true,
+  "differences": {},
+  "settings": {
+    "model": "/tmp/models/mixed-blocks-local",
+    "tokenizer": null,
+    "served_model_name": [
+      "qwen3-8b"
+    ],
+    "dtype": "half",
+    "max_model_len": 16384,
+    "gpu_memory_utilization": 0.94,
+    "tensor_parallel_size": 2,
+    "attention_backend": "FLASHINFER",
+    "max_num_seqs": 64,
+    "disable_custom_all_reduce": true,
+    "enable_batch_sharded_sampling": false,
+    "linear_backend": "auto",
+    "speculative_config": {
+      "model": "/tmp/models/eagle3",
+      "num_speculative_tokens": 3,
+      "num_speculative_tokens_per_batch_size": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          5,
+          32,
+          2
+        ],
+        [
+          33,
+          4096,
+          1
+        ]
+      ],
+      "use_local_argmax_reduction": true,
+      "attention_backend": "TRITON_ATTN"
+    },
+    "max_cudagraph_capture_size": 128
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "by_arm": {
+    "mixed-blocks+draft-two-at-32+local-argmax+staged": [
+      "vllm/torch_compile_cache/f4b04ef167",
+      "vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292",
+      "vllm/torch_compile_cache/torch_aot_compile/a845a050701e095ce80a40f4ad9d80114f5b0ee1ed9e572de30cb74307d0db5b"
+    ],
+    "mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged": [
+      "vllm/torch_compile_cache/50f36c6c28",
+      "vllm/torch_compile_cache/torch_aot_compile/55e934f1d6ab85f26479111980308563996b70828067dd543841039b4d134d6e",
+      "vllm/torch_compile_cache/torch_aot_compile/adb59f81e8c8961897742c45fdf59b09ee46eefee11a244d0ad0f91a1f28eb2b"
+    ],
+    "head-mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged": [
+      "vllm/torch_compile_cache/5dfd1f91e1",
+      "vllm/torch_compile_cache/torch_aot_compile/6862096fec69c124fc685ba260ff7159c554fc5b3eb235e44a6d3b703e7f3228",
+      "vllm/torch_compile_cache/torch_aot_compile/adf3c7abfab030a6c2344a0f91a684b88ba7ff18eb2cffb2aa2ec981142a6186"
+    ],
+    "head-mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged+custom-collective": [
+      "vllm/torch_compile_cache/torch_aot_compile/6862096fec69c124fc685ba260ff7159c554fc5b3eb235e44a6d3b703e7f3228",
+      "vllm/torch_compile_cache/torch_aot_compile/adf3c7abfab030a6c2344a0f91a684b88ba7ff18eb2cffb2aa2ec981142a6186"
+    ]
+  }
+}

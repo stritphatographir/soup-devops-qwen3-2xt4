@@ -1,0 +1,16 @@
+{
+  "seed": 223,
+  "completed": [
+    "baseline"
+  ],
+  "failed": {
+    "release": "The scored router process did not use the mounted release command"
+  },
+  "skipped": [
+    "release-redhat-packed"
+  ],
+  "skip_reasons": {
+    "release-redhat-packed": "release reference failed"
+  },
+  "cache_error": null
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "prompt": "Write one sentence about how to care for a houseplant.",
+    "text_equal": true,
+    "tokens_equal": true,
+    "common_prefix_tokens": 21,
+    "common_prefix_logprobs_compared": 21,
+    "max_abs_logprob_delta": 0.013803422451019287
+  },
+  {
+    "prompt": "Convert 250 centimeters to meters. Give only the number and unit.",
+    "text_equal": true,
+    "tokens_equal": true,
+    "common_prefix_tokens": 5,
+    "common_prefix_logprobs_compared": 5,
+    "max_abs_logprob_delta": 0.0038817226886749268
+  },
+  {
+    "prompt": "Explain the difference between a lake and a pond in one sentence.",
+    "text_equal": false,
+    "tokens_equal": false,
+    "common_prefix_tokens": 31,
+    "first_different_token": {
+      "index": 31,
+      "release-humming": 19300,
+      "release": 43810
+    },
+    "common_prefix_logprobs_compared": 31,
+    "max_abs_logprob_delta": 0.013945460319519043
+  },
+  {
+    "prompt": "Write a Python expression that gives the last element of a nonempty list named items.",
+    "text_equal": true,
+    "tokens_equal": true,
+    "common_prefix_tokens": 48,
+    "common_prefix_logprobs_compared": 48,
+    "max_abs_logprob_delta": 0.003113001585006714
+  }
+]

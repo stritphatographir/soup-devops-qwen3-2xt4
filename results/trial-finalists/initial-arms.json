@@ -1,0 +1,10 @@
+{
+  "completed": [
+    "baseline",
+    "mixed-blocks+draft-two-at-32+local-argmax+staged",
+    "mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged",
+    "head-mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged"
+  ],
+  "failed": {},
+  "skipped": []
+}

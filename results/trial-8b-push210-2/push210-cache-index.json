@@ -1,0 +1,22 @@
+{
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "by_arm": {
+    "v4-control": [
+      "vllm/torch_compile_cache/torch_aot_compile/731de306c53b9e5a01d250e36a261d81e5ee76471a24b4e7c1aa6918c72e5f66",
+      "vllm/torch_compile_cache/torch_aot_compile/77b1259be6d0d64eb384f5c3711e504a1133913a33ac69f07b4f872457063062"
+    ],
+    "v4-draft-w4": [
+      "vllm/torch_compile_cache/681a4961f7",
+      "vllm/torch_compile_cache/torch_aot_compile/0e5f48557419a9819793dfc5e19ae9eb7a5e178ec3ffec76e604d5820c364eb3",
+      "vllm/torch_compile_cache/torch_aot_compile/ced5d68eb31b1ea057689d0f8a3ed4b1467512ec4cf846f94a3ed58d5fe50611"
+    ],
+    "v4-tight-sched": [
+      "vllm/torch_compile_cache/719bf551a0",
+      "vllm/torch_compile_cache/torch_aot_compile/00b941c23d122284fb47439ef494e3f243344e40db0a354a7afdde1be54b2e9d",
+      "vllm/torch_compile_cache/torch_aot_compile/3e4a9c019d3b1e543c6874c85b44a1e84b2fd5d660628c7a403cda844e99a23c"
+    ]
+  }
+}

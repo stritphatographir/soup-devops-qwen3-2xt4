@@ -1,0 +1,18 @@
+{
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "by_arm": {
+    "stack-short-w8head": [
+      "vllm/torch_compile_cache/6f998c55f3",
+      "vllm/torch_compile_cache/torch_aot_compile/731de306c53b9e5a01d250e36a261d81e5ee76471a24b4e7c1aa6918c72e5f66",
+      "vllm/torch_compile_cache/torch_aot_compile/77b1259be6d0d64eb384f5c3711e504a1133913a33ac69f07b4f872457063062"
+    ],
+    "stack-short-k4-w8head": [
+      "vllm/torch_compile_cache/2eff909ec3",
+      "vllm/torch_compile_cache/torch_aot_compile/b10dcf64e368fba91b686d9ca231de813e6b2c4a8bd851d224587ba9d1d14124",
+      "vllm/torch_compile_cache/torch_aot_compile/e85b97c4b36ac364ea7fb2d07f38132955fa00b67e5f2f806a86c3e68f0ae62a"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "source": "private-dataset-v1",
+    "name": "int8-00.safetensors",
+    "bytes": 2251202320,
+    "sha256": "c1677a108a78a453f872017a832f21da2e848125c674653ab43cebc5debc2023",
+    "expected": "c1677a108a78a453f872017a832f21da2e848125c674653ab43cebc5debc2023",
+    "match": true
+  },
+  {
+    "source": "private-dataset-v1",
+    "name": "int8-01.safetensors",
+    "bytes": 1134659496,
+    "sha256": "58efe328895c12e6c8e83318b7c97ad552ca5b9431724f84f65709ce24249909",
+    "expected": "58efe328895c12e6c8e83318b7c97ad552ca5b9431724f84f65709ce24249909",
+    "match": true
+  },
+  {
+    "source": "private-dataset-v1",
+    "name": "int8-02.safetensors",
+    "bytes": 1028719496,
+    "sha256": "301ce7d8e2a02dd9d8dd69e9688eaf0acd5696e2bc1728612ef5005624a66e21",
+    "expected": "301ce7d8e2a02dd9d8dd69e9688eaf0acd5696e2bc1728612ef5005624a66e21",
+    "match": true
+  },
+  {
+    "source": "private-dataset-v1",
+    "name": "int8-03.safetensors",
+    "bytes": 1022675664,
+    "sha256": "19b53d3a7a7a7b7f8912701c3d59e2b7f8618e054c884cefd9e69099b72a4c9f",
+    "expected": "19b53d3a7a7a7b7f8912701c3d59e2b7f8618e054c884cefd9e69099b72a4c9f",
+    "match": true
+  },
+  {
+    "source": "private-dataset-v1",
+    "name": "int8-04.safetensors",
+    "bytes": 1244659840,
+    "sha256": "16c3a004b23371ef2cf248a2baf4869d3969dbcf37e792b48008d73036872855",
+    "expected": "16c3a004b23371ef2cf248a2baf4869d3969dbcf37e792b48008d73036872855",
+    "match": true
+  },
+  {
+    "source": "private-dataset-v1",
+    "name": "config.json",
+    "bytes": 1598,
+    "sha256": "fcbf8f3d8d77335c022de3a5bde06e25a7bdbddd42336a575abbe81a2912a6a6",
+    "expected": "fcbf8f3d8d77335c022de3a5bde06e25a7bdbddd42336a575abbe81a2912a6a6",
+    "match": true
+  },
+  {
+    "source": "precision-trial-input",
+    "name": "int8-00.safetensors",
+    "bytes": 2251202320,
+    "sha256": "c1677a108a78a453f872017a832f21da2e848125c674653ab43cebc5debc2023",
+    "expected": "c1677a108a78a453f872017a832f21da2e848125c674653ab43cebc5debc2023",
+    "match": true
+  },
+  {
+    "source": "precision-trial-input",
+    "name": "int8-01.safetensors",
+    "bytes": 1134659496,
+    "sha256": "58efe328895c12e6c8e83318b7c97ad552ca5b9431724f84f65709ce24249909",
+    "expected": "58efe328895c12e6c8e83318b7c97ad552ca5b9431724f84f65709ce24249909",
+    "match": true
+  },
+  {
+    "source": "precision-trial-input",
+    "name": "int8-02.safetensors",
+    "bytes": 1028719496,
+    "sha256": "301ce7d8e2a02dd9d8dd69e9688eaf0acd5696e2bc1728612ef5005624a66e21",
+    "expected": "301ce7d8e2a02dd9d8dd69e9688eaf0acd5696e2bc1728612ef5005624a66e21",
+    "match": true
+  },
+  {
+    "source": "precision-trial-input",
+    "name": "int8-03.safetensors",
+    "bytes": 1022675664,
+    "sha256": "19b53d3a7a7a7b7f8912701c3d59e2b7f8618e054c884cefd9e69099b72a4c9f",
+    "expected": "19b53d3a7a7a7b7f8912701c3d59e2b7f8618e054c884cefd9e69099b72a4c9f",
+    "match": true
+  },
+  {
+    "source": "precision-trial-input",
+    "name": "int8-04.safetensors",
+    "bytes": 1244659840,
+    "sha256": "16c3a004b23371ef2cf248a2baf4869d3969dbcf37e792b48008d73036872855",
+    "expected": "16c3a004b23371ef2cf248a2baf4869d3969dbcf37e792b48008d73036872855",
+    "match": true
+  },
+  {
+    "source": "precision-trial-input",
+    "name": "config.json",
+    "bytes": 1598,
+    "sha256": "fcbf8f3d8d77335c022de3a5bde06e25a7bdbddd42336a575abbe81a2912a6a6",
+    "expected": "fcbf8f3d8d77335c022de3a5bde06e25a7bdbddd42336a575abbe81a2912a6a6",
+    "match": true
+  },
+  {
+    "source": "output-head-v2",
+    "name": "int8-04.safetensors",
+    "bytes": 636916016,
+    "sha256": "fdbd3d6c76da4279e4c93180505b72ef8e3a26509354878d34874e7aabe4778a",
+    "expected": "fdbd3d6c76da4279e4c93180505b72ef8e3a26509354878d34874e7aabe4778a",
+    "match": true
+  },
+  {
+    "source": "output-head-v2",
+    "name": "config.json",
+    "bytes": 1693,
+    "sha256": "30e92e2b86baae3c0e2cf593a608dbd2d0a6b1f4af99ddf7a8355e1fa3f44da6",
+    "expected": "30e92e2b86baae3c0e2cf593a608dbd2d0a6b1f4af99ddf7a8355e1fa3f44da6",
+    "match": true
+  }
+]

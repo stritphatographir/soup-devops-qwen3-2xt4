@@ -1,0 +1,25 @@
+[{"stream_name":"stdout","time":4.399389655,"data":"Changes from release: packed_output_head\n"}
+,{"stream_name":"stdout","time":417.251195446,"data":"baseline ready in 412.9 s\n"}
+,{"stream_name":"stdout","time":417.251247748,"data":"baseline: 300 public quality items\n"}
+,{"stream_name":"stdout","time":531.215837978,"data":"baseline: 1000 hidden quality items\n"}
+,{"stream_name":"stdout","time":938.519981422,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":961.843076378,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":961.886278293,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":1273.385405373,"data":"   S3: 14 requests, {'ok': 14}, took 311 s\n"}
+,{"stream_name":"stdout","time":1278.392012886,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":1541.894297339,"data":"   S1: 260 requests, {'ok': 260}, took 264 s\n"}
+,{"stream_name":"stdout","time":1546.903627928,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":1816.284903004,"data":"   S2: 64 requests, {'ok': 64}, took 269 s\n"}
+,{"stream_name":"stdout","time":1821.294569237,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":1954.929461099,"data":"   S4: 129 requests, {'ok': 129}, took 134 s\n"}
+,{"stream_name":"stdout","time":1959.9553007,"data":"saved /kaggle/working/baseline/run.json; now: python score.py --run /kaggle/working/baseline/run.json\n"}
+,{"stream_name":"stdout","time":1965.519320406,"data":"baseline / score.txt: SCORE: +6.5 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":2227.600435104,"data":"release ready in 260.3 s\n"}
+,{"stream_name":"stdout","time":2229.146933027,"data":"release failed: The scored router process did not use the mounted release command\n"}
+,{"stream_name":"stderr","time":2231.600314674,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2231.600374448,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2231.854755535,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2231.854809423,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2232.925098423,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2234.226511062,"data":"[NbConvertApp] Writing 434966 bytes to __results__.html\n"}
+]

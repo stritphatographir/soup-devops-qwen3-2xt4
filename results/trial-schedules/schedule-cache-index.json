@@ -1,0 +1,23 @@
+{
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "by_arm": {
+    "release": [
+      "vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292",
+      "vllm/torch_compile_cache/torch_aot_compile/a845a050701e095ce80a40f4ad9d80114f5b0ee1ed9e572de30cb74307d0db5b"
+    ],
+    "short": [
+      "vllm/torch_compile_cache/1ada4d9df3",
+      "vllm/torch_compile_cache/torch_aot_compile/707ec1625d6df3671cd0d96b08762b6aae268b472ee910173bff003b4dd03b1f",
+      "vllm/torch_compile_cache/torch_aot_compile/774a243da831a9d18211223b7a887bcf55daa7988a695cedb1c45ac580f38a17"
+    ],
+    "wide": [
+      "vllm/torch_compile_cache/d4f905ff0f",
+      "vllm/torch_compile_cache/torch_aot_compile/690f152d0babba43c417ab3ea977fc9529e27d25d84389d144cd31cdb60e89c0",
+      "vllm/torch_compile_cache/torch_aot_compile/8dab10b6822f7b27b1e4d61bea6d2cd7b5a88db0120438a0396d27cd5db96473"
+    ]
+  },
+  "archive_sha256": "a66f78ed5b4ce89898f6874f95fc7c530716be6b0f016c1edeb3a7abc323bb87"
+}

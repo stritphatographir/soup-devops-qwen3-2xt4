@@ -1,0 +1,500 @@
+[
+  {
+    "arm": "mixed-blocks+draft-two-at-32+local-argmax+staged",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 170.135,
+    "public_correct": 221,
+    "requests": 968,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 140.5,
+      "S2": 6.4,
+      "S3": 11.6,
+      "S4": 125.0
+    },
+    "good": {
+      "S1": 562,
+      "S2": 64,
+      "S3": 58,
+      "S4": 250
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 339.3,
+    "paired_public_set": 184.697,
+    "practice": {
+      "83": {
+        "correct": 757,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 34,
+        "previously_correct_now_wrong": 40,
+        "delta_pp": -0.6,
+        "paired_standard_error_pp": 0.86,
+        "paired_score": 184.697
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          246,
+          246
+        ],
+        "mean_percent": [
+          98.2,
+          98.3
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          128,
+          128
+        ],
+        "mean_percent": [
+          98.9,
+          99.3
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          299,
+          299
+        ],
+        "mean_percent": [
+          95.4,
+          95.3
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.4,
+          97.6
+        ],
+        "both_at_least_50_percent": true
+      }
+    },
+    "head": "Red Hat",
+    "local_argmax_log": true,
+    "stock_collective_log": false,
+    "draft_acceptance": {
+      "S3": {
+        "intervals": 29,
+        "accepted": 17916,
+        "proposed": 33624,
+        "accepted_percent": 53.28,
+        "median_interval_mean_length": 2.53
+      },
+      "S1": {
+        "intervals": 24,
+        "accepted": 84966,
+        "proposed": 121115,
+        "accepted_percent": 70.15,
+        "median_interval_mean_length": 2.4050000000000002
+      },
+      "S2": {
+        "intervals": 11,
+        "accepted": 1478,
+        "proposed": 3524,
+        "accepted_percent": 41.94,
+        "median_interval_mean_length": 1.91
+      },
+      "S4": {
+        "intervals": 11,
+        "accepted": 32938,
+        "proposed": 46912,
+        "accepted_percent": 70.21,
+        "median_interval_mean_length": 1.75
+      }
+    },
+    "quality_shifts_pp": {
+      "83": -0.6
+    },
+    "eligible": true
+  },
+  {
+    "arm": "head-mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged+custom-collective",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 163.888,
+    "public_correct": 222,
+    "requests": 928,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 132.25,
+      "S2": 6.4,
+      "S3": 12.0,
+      "S4": 119.5
+    },
+    "good": {
+      "S1": 529,
+      "S2": 64,
+      "S3": 60,
+      "S4": 239
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 93.0,
+    "paired_public_set": 178.113,
+    "practice": {
+      "113": {
+        "correct": 761,
+        "baseline_correct": 759,
+        "previously_wrong_now_correct": 38,
+        "previously_correct_now_wrong": 36,
+        "delta_pp": 0.2,
+        "paired_standard_error_pp": 0.861,
+        "paired_score": 178.113
+      },
+      "83": {
+        "correct": 752,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 30,
+        "previously_correct_now_wrong": 41,
+        "delta_pp": -1.1,
+        "paired_standard_error_pp": 0.842,
+        "paired_score": 178.113
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          248,
+          248
+        ],
+        "mean_percent": [
+          98.9,
+          98.8
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          126,
+          126
+        ],
+        "mean_percent": [
+          99.5,
+          99.5
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          96.2,
+          96.0
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.3,
+          97.2
+        ],
+        "both_at_least_50_percent": true
+      }
+    },
+    "head": "ShareGPT",
+    "local_argmax_log": true,
+    "stock_collective_log": true,
+    "draft_acceptance": {
+      "S3": {
+        "intervals": 29,
+        "accepted": 17473,
+        "proposed": 37218,
+        "accepted_percent": 46.95,
+        "median_interval_mean_length": 2.39
+      },
+      "S1": {
+        "intervals": 24,
+        "accepted": 76739,
+        "proposed": 121318,
+        "accepted_percent": 63.25,
+        "median_interval_mean_length": 2.25
+      },
+      "S2": {
+        "intervals": 12,
+        "accepted": 1491,
+        "proposed": 3589,
+        "accepted_percent": 41.54,
+        "median_interval_mean_length": 1.935
+      },
+      "S4": {
+        "intervals": 11,
+        "accepted": 30280,
+        "proposed": 46762,
+        "accepted_percent": 64.75,
+        "median_interval_mean_length": 1.75
+      }
+    },
+    "quality_shifts_pp": {
+      "113": 0.2,
+      "83": -1.1
+    },
+    "eligible": true
+  },
+  {
+    "arm": "head-mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 163.358,
+    "public_correct": 223,
+    "requests": 933,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 133.5,
+      "S2": 6.4,
+      "S3": 11.4,
+      "S4": 122.5
+    },
+    "good": {
+      "S1": 534,
+      "S2": 64,
+      "S3": 57,
+      "S4": 245
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 309.3,
+    "paired_public_set": 177.555,
+    "practice": {
+      "113": {
+        "correct": 756,
+        "baseline_correct": 759,
+        "previously_wrong_now_correct": 39,
+        "previously_correct_now_wrong": 42,
+        "delta_pp": -0.3,
+        "paired_standard_error_pp": 0.9,
+        "paired_score": 177.555
+      },
+      "83": {
+        "correct": 750,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 30,
+        "previously_correct_now_wrong": 43,
+        "delta_pp": -1.3,
+        "paired_standard_error_pp": 0.854,
+        "paired_score": 177.555
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          248,
+          248
+        ],
+        "mean_percent": [
+          98.5,
+          98.4
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          127,
+          127
+        ],
+        "mean_percent": [
+          99.4,
+          99.6
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          299,
+          299
+        ],
+        "mean_percent": [
+          95.8,
+          95.9
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.5,
+          97.7
+        ],
+        "both_at_least_50_percent": true
+      }
+    },
+    "head": "ShareGPT",
+    "local_argmax_log": true,
+    "stock_collective_log": false,
+    "draft_acceptance": {
+      "S3": {
+        "intervals": 29,
+        "accepted": 16705,
+        "proposed": 35799,
+        "accepted_percent": 46.66,
+        "median_interval_mean_length": 2.35
+      },
+      "S1": {
+        "intervals": 24,
+        "accepted": 77468,
+        "proposed": 122462,
+        "accepted_percent": 63.26,
+        "median_interval_mean_length": 2.26
+      },
+      "S2": {
+        "intervals": 12,
+        "accepted": 1492,
+        "proposed": 3593,
+        "accepted_percent": 41.53,
+        "median_interval_mean_length": 1.9449999999999998
+      },
+      "S4": {
+        "intervals": 11,
+        "accepted": 30284,
+        "proposed": 46552,
+        "accepted_percent": 65.05,
+        "median_interval_mean_length": 1.72
+      }
+    },
+    "quality_shifts_pp": {
+      "113": -0.3,
+      "83": -1.3
+    },
+    "eligible": true
+  },
+  {
+    "arm": "mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 160.132,
+    "public_correct": 221,
+    "requests": 932,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 134.5,
+      "S2": 6.4,
+      "S3": 10.8,
+      "S4": 120.0
+    },
+    "good": {
+      "S1": 538,
+      "S2": 64,
+      "S3": 54,
+      "S4": 240
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 240.0,
+    "paired_public_set": 174.155,
+    "practice": {
+      "113": {
+        "correct": 761,
+        "baseline_correct": 759,
+        "previously_wrong_now_correct": 38,
+        "previously_correct_now_wrong": 36,
+        "delta_pp": 0.2,
+        "paired_standard_error_pp": 0.861,
+        "paired_score": 174.155
+      },
+      "83": {
+        "correct": 756,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 34,
+        "previously_correct_now_wrong": 41,
+        "delta_pp": -0.7,
+        "paired_standard_error_pp": 0.866,
+        "paired_score": 174.155
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          247,
+          247
+        ],
+        "mean_percent": [
+          98.5,
+          98.4
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          129,
+          129
+        ],
+        "mean_percent": [
+          98.5,
+          98.3
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          95.2,
+          95.2
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.0,
+          97.1
+        ],
+        "both_at_least_50_percent": true
+      }
+    },
+    "head": "ShareGPT",
+    "local_argmax_log": true,
+    "stock_collective_log": false,
+    "draft_acceptance": {
+      "S3": {
+        "intervals": 30,
+        "accepted": 16304,
+        "proposed": 34761,
+        "accepted_percent": 46.9,
+        "median_interval_mean_length": 2.4050000000000002
+      },
+      "S1": {
+        "intervals": 24,
+        "accepted": 78552,
+        "proposed": 123544,
+        "accepted_percent": 63.58,
+        "median_interval_mean_length": 2.2649999999999997
+      },
+      "S2": {
+        "intervals": 11,
+        "accepted": 1450,
+        "proposed": 3529,
+        "accepted_percent": 41.09,
+        "median_interval_mean_length": 1.89
+      },
+      "S4": {
+        "intervals": 11,
+        "accepted": 30747,
+        "proposed": 47073,
+        "accepted_percent": 65.32,
+        "median_interval_mean_length": 1.71
+      }
+    },
+    "quality_shifts_pp": {
+      "113": 0.2,
+      "83": -0.7
+    },
+    "eligible": true
+  }
+]

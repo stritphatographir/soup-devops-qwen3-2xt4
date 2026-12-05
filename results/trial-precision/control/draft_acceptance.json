@@ -1,0 +1,30 @@
+{
+  "S3": {
+    "intervals": 29,
+    "accepted": 15227,
+    "proposed": 29142,
+    "accepted_percent": 52.25,
+    "median_interval_mean_length": 2.58
+  },
+  "S1": {
+    "intervals": 0,
+    "accepted": 0,
+    "proposed": 0,
+    "accepted_percent": null,
+    "median_interval_mean_length": null
+  },
+  "S2": {
+    "intervals": 9,
+    "accepted": 25,
+    "proposed": 105,
+    "accepted_percent": 23.81,
+    "median_interval_mean_length": 1.5
+  },
+  "S4": {
+    "intervals": 0,
+    "accepted": 0,
+    "proposed": 0,
+    "accepted_percent": null,
+    "median_interval_mean_length": null
+  }
+}

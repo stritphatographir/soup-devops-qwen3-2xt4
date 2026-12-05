@@ -1,0 +1,63 @@
+{
+ "runs": [
+  "results/run1/results/run.json",
+  "results/run2/results/run.json",
+  "results/run3/results/run.json"
+ ],
+ "goodput_per_min": {
+  "S1": 54.5,
+  "S2": 3.3,
+  "S3": 2.2,
+  "S4": 55.0
+ },
+ "spread": {
+  "S1": {
+   "min": 53.5,
+   "max": 55.25,
+   "rel_range": 0.03211009174311927
+  },
+  "S2": {
+   "min": 3.2,
+   "max": 3.4,
+   "rel_range": 0.06060606060606053
+  },
+  "S3": {
+   "min": 2.0,
+   "max": 3.0,
+   "rel_range": 0.45454545454545453
+  },
+  "S4": {
+   "min": 54.0,
+   "max": 55.0,
+   "rel_range": 0.01818181818181818
+  }
+ },
+ "p50": {
+  "S1": {
+   "ttft_p50": 0.5434,
+   "tpot_p50": 0.12859,
+   "e2e_p50": 33.5359
+  },
+  "S2": {
+   "ttft_p50": 144.9585,
+   "tpot_p50": 1.14458,
+   "e2e_p50": 205.2747
+  },
+  "S3": {
+   "ttft_p50": 0.2062,
+   "tpot_p50": 0.04792,
+   "e2e_p50": 24.6997
+  },
+  "S4": {
+   "ttft_p50": 0.4434,
+   "tpot_p50": 0.14689,
+   "e2e_p50": 39.4359
+  }
+ },
+ "quality_acc": 0.7533333333333333,
+ "quality_runs": [
+  0.7533333333333333,
+  0.7533333333333333
+ ],
+ "quality_note": "public set v2 (100 GSM8K + 100 CRUXEval + 100 TriviaQA), fp16 baseline, 2 runs in one session, 2026-11-29"
+}

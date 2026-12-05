@@ -1,0 +1,23 @@
+{
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "by_arm": {
+    "stack-short": [
+      "vllm/torch_compile_cache/b53fb6ff90",
+      "vllm/torch_compile_cache/torch_aot_compile/4435c8f3bea5dc99b903779ba612261daedff79b68d952fe9914c11fc0bb9edd",
+      "vllm/torch_compile_cache/torch_aot_compile/90b0e32d5901ebef7518033207c0a1acc9511e281cb4b18cc6f1ed619ebe95bd"
+    ],
+    "stack-short-k4": [
+      "vllm/torch_compile_cache/404f4ad8ae",
+      "vllm/torch_compile_cache/torch_aot_compile/752ff66a6045b50b0b3d51b7d935a00eef84c9c393d965c6f4d18e25241b08b8",
+      "vllm/torch_compile_cache/torch_aot_compile/be223c531fea2cecf351ae6b019fca3cad9c27fb1b7640e97774b9f6d2acfb42"
+    ],
+    "stack-short-w8head": [
+      "vllm/torch_compile_cache/6f998c55f3",
+      "vllm/torch_compile_cache/torch_aot_compile/731de306c53b9e5a01d250e36a261d81e5ee76471a24b4e7c1aa6918c72e5f66",
+      "vllm/torch_compile_cache/torch_aot_compile/77b1259be6d0d64eb384f5c3711e504a1133913a33ac69f07b4f872457063062"
+    ]
+  }
+}

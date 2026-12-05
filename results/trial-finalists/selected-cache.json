@@ -1,0 +1,15 @@
+{
+  "arm": "mixed-blocks+draft-two-at-32+local-argmax+staged",
+  "roots": [
+    "vllm/torch_compile_cache/f4b04ef167",
+    "vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292",
+    "vllm/torch_compile_cache/torch_aot_compile/a845a050701e095ce80a40f4ad9d80114f5b0ee1ed9e572de30cb74307d0db5b"
+  ],
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "members": 2685,
+  "bytes": 41977554,
+  "sha256": "abbb21f96f89f7f65b4c9b95e44f41e7d6fc2221833270857c4c798c1bd6573a"
+}

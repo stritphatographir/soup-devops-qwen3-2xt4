@@ -1,0 +1,86 @@
+{
+  "skip": false,
+  "flags": [
+    "--spec-json={\"model\":\"/tmp/models/eagle3\",\"num_speculative_tokens\":3,\"num_speculative_tokens_per_batch_size\":[[1,32,3],[33,4096,2]],\"use_local_argmax_reduction\":true,\"attention_backend\":\"TRITON_ATTN\"}",
+    "--engine-args=--compilation-config.max_cudagraph_capture_size 192"
+  ],
+  "graph_cap": 192,
+  "schedule": [
+    [
+      1,
+      32,
+      3
+    ],
+    [
+      33,
+      4096,
+      2
+    ]
+  ],
+  "speculative_config": {
+    "model": "/tmp/models/eagle3",
+    "num_speculative_tokens": 3,
+    "num_speculative_tokens_per_batch_size": [
+      [
+        1,
+        32,
+        3
+      ],
+      [
+        33,
+        4096,
+        2
+      ]
+    ],
+    "use_local_argmax_reduction": true,
+    "attention_backend": "TRITON_ATTN"
+  },
+  "engine": [
+    "vllm",
+    "serve",
+    "/tmp/models/mixed-blocks-local",
+    "--served-model-name",
+    "qwen3-8b",
+    "--dtype",
+    "half",
+    "--max-model-len",
+    "16384",
+    "--attention-backend",
+    "FLASHINFER",
+    "--gpu-memory-utilization",
+    "0.94",
+    "--tensor-parallel-size",
+    "2",
+    "--port",
+    "8001",
+    "--disable-custom-all-reduce",
+    "--max-num-seqs",
+    "64",
+    "--compilation-config.max_cudagraph_capture_size",
+    "128",
+    "--compilation-config.max_cudagraph_capture_size",
+    "192",
+    "--speculative-config",
+    "{\"model\":\"/tmp/models/eagle3\",\"num_speculative_tokens\":3,\"num_speculative_tokens_per_batch_size\":[[1,32,3],[33,4096,2]],\"use_local_argmax_reduction\":true,\"attention_backend\":\"TRITON_ATTN\"}"
+  ],
+  "router": [
+    "/usr/bin/python3",
+    "/kaggle/input/datasets/tukhtakhunovamir/soup-tools/router.py",
+    "--port",
+    "8000",
+    "--backends",
+    "tp2=http://127.0.0.1:8001",
+    "--policy",
+    "single",
+    "--queue-order",
+    "sjf",
+    "--long-chars",
+    "8000",
+    "--prefix-cache-entries",
+    "4096",
+    "--long-prefills",
+    "8",
+    "--long-mode",
+    "group"
+  ]
+}

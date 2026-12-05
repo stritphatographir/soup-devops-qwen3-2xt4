@@ -1,0 +1,22 @@
+{
+  "match": true,
+  "differences": {},
+  "settings": {
+    "model": "/tmp/models/q30",
+    "tokenizer": null,
+    "served_model_name": [
+      "qwen3-30b-a3b"
+    ],
+    "dtype": "half",
+    "max_model_len": 16384,
+    "gpu_memory_utilization": 0.94,
+    "tensor_parallel_size": 2,
+    "attention_backend": "FLASHINFER",
+    "max_num_seqs": null,
+    "disable_custom_all_reduce": true,
+    "enable_batch_sharded_sampling": false,
+    "linear_backend": "auto",
+    "speculative_config": null,
+    "max_cudagraph_capture_size": null
+  }
+}

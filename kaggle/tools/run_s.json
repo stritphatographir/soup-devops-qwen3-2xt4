@@ -1,0 +1,14 @@
+{
+ "setup": [],
+ "engines": [
+  {
+   "name": "serve",
+   "port": 8000,
+   "cmd": "python $(dirname $(find /kaggle/input -name serve.py | head -1))/serve.py --preset 30b"
+  }
+ ],
+ "router": null,
+ "quality": true,
+ "model_name": "qwen3-30b-a3b",
+ "baseline": "baseline_30b.json"
+}

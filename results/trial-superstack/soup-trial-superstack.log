@@ -1,0 +1,227 @@
+[{"stream_name":"stdout","time":1.29507594,"data":"Starting arm baseline (seed 251)\n"}
+,{"stream_name":"stdout","time":1.295113777,"data":"Running /usr/bin/python3 -c\n"}
+,{"stream_name":"stdout","time":1.934084243,"data":"+ rm -rf '/usr/local/lib/python3.13/dist-packages/setuptools-81.0.0.dist-info' '/usr/local/lib/python3.13/dist-packages/torch-2.11.0+cu130.dist-info' '/usr/local/lib/python3.13/dist-packages/nvtx-0.2.16.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cublas-13.1.0.3.dist-info' '/usr/local/lib/python3.13/dist-packages/llvmlite-0.44.0.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_sdk-1.42.1.dist-info' '/usr/local/lib/python3.13/dist-packages/fastapi-0.141.1.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_nccl_cu13-2.28.9.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_api-1.42.1.dist-info' '/usr/local/lib/python3.13/dist-packages/torchvision-0.26.0+cu130.dist-info' '/usr/local/lib/python3.13/dist-packages/lark-1.3.1.dist-info' '/usr/local/lib/python3.13/dist-packages/triton-3.6.0.dist-info' '/usr/local/lib/python3.13/dist-packages/numba-0.61.2.dist-info' '/usr/local/lib/python3.13/dist-packages/cuda_core-0.7.0.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cusparselt_cu13-0.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/huggingface_hub-1.33.0.dist-info' '/usr/local/lib/python3.13/dist-packages/torchcodec-0.11.0+cu130.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_semantic_conventions-0.63b1.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cudnn_cu13-9.19.0.56.dist-info' '/usr/local/lib/python3.13/dist-packages/cuda_toolkit-13.0.2.dist-info' '/usr/local/bin/huggingface-cli' '/usr/local/lib/python3.13/dist-packages/setuptools' '/usr/local/lib/python3.13/dist-packages/setuptools-80.10.2.dist-info' '/usr/local/lib/python3.13/dist-packages/pkg_resources' '/usr/local/lib/python3.13/dist-packages/_distutils_hack' '/usr/local/lib/python3.13/dist-packages/distutils-precedence.pth' '/usr/local/lib/python3.13/dist-packages/rich_toolkit-0.20.6.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cudnn_frontend-1.33.0.dist-info' '/usr/local/lib/python3.13/dist-packages/numba' '/usr/local/lib/python3.13/dist-packages/partial_json_parser' '/usr/local/lib/python3.13/dist-packages/llguidance' '/usr/local/lib/python3.13/dist-packages/agent_detector' '/usr/local/lib/python3.13/dist-packages/nvidia_cutlass_dsl' '/usr/local/lib/python3.13/dist-packages/cuda_toolkit-13.0.3.0.dist-info' '/usr/local/lib/python3.13/dist-packages/xgrammar-0.2.8.dist-info' '/usr/local/lib/python3.13/dist-packages/depyf-0.20.0.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_exporter_otlp_proto_grpc-1.45.3.dist-info' '/usr/local/lib/python3.13/dist-packages/compressed_tensors' '/usr/local/lib/python3.13/dist-packages/torchvision-0.29.0.dist-info' '/usr/local/lib/python3.13/dist-packages/b12x' '/usr/local/lib/python3.13/dist-packages/fastapi' '/usr/local/lib/python3.13/dist-packages/opentelemetry_exporter_otlp-1.45.3.dist-info' '/usr/local/lib/python3.13/dist-packages/loguru' '/usr/local/lib/python3.13/dist-packages/triton' '/usr/local/lib/python3.13/dist-packages/oss_harmony-0.0.12.dist-info' '/usr/local/lib/python3.13/dist-packages/partial_json_parser-0.2.1.1.post7.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_exporter_http_transport-0.66b3.dist-info' '/usr/local/lib/python3.13/dist-packages/rignore-0.8.1.dist-info' '/usr/local/lib/python3.13/dist-packages/PyNvVideoCodec' '/usr/local/lib/python3.13/dist-packages/fastar' '/usr/local/lib/python3.13/dist-packages/pynvvideocodec.' '/usr/local/lib/python3.13/dist-packages/torchgen' '/usr/local/lib/python3.13/dist-packages/fastsafetensors-0.5.0.dist-info' '/usr/local/lib/python3.13/dist-packages/tokenspeed_triton-3.9.10.post20261028.dist-info' '/usr/local/lib/python3.13/dist-packages/z3' '/usr/local/lib/python3.13/dist-packages/tilelang-0.1.12.dist-info' '/usr/local/lib/python3.13/dist-packages/pybase64' '/usr/local/lib/python3.13/dist-packages/benchmarks' '/usr/local/lib/python3.13/dist-packages/fastsafetensors' '/usr/local/lib/python3.13/dist-packages/lm_format_enforcer-0.11.3.dist-info' '/usr/local/lib/python3.13/dist-packages/huggingface_hub-2.5.0.dist-info' '/usr/local/lib/python3.13/dist-packages/humming_kernels-0.1.19.dist-info' '/usr/local/lib/python3.13/dist-packages/vllm' '/usr/local/lib/python3.13/dist-packages/instanttensor' '/usr/local/lib/python3.13/dist-packages/opentelemetry_exporter_otlp_common-0.66b3.dist-info' '/usr/local/lib/python3.13/dist-packages/pydantic_extra_types-2.11.1.dist-info' '/usr/local/lib/python3.13/dist-packages/anthropic' '/usr/local/lib/python3.13/dist-packages/torch_c_dlpack_ext-0.1.5.dist-info' '/usr/local/lib/python3.13/dist-packages/fastapi-0.136.3.dist-info' '/usr/local/lib/python3.13/dist-packages/astor' '/usr/local/lib/python3.13/dist-packages/opentelemetry' '/usr/local/lib/python3.13/dist-packages/tokenspeed_mla-2.0.3.dist-info' '/usr/local/lib/python3.13/dist-packages/pydantic_extra_types' '/usr/local/lib/python3.13/dist-packages/numba-0.65.0.dist-info' '/usr/local/lib/python3.13/dist-packages/humming' '/usr/local/lib/python3.13/dist-packages/torchcodec-1.0.0.dist-info' '/usr/local/lib/python3.13/dist-packages/torch' '/usr/local/lib/python3.13/dist-packages/supervisor' '/usr/local/lib/python3.13/dist-packages/outlines_core-0.2.14.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cublas-13.1.1.3.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_api-1.45.3.dist-info' '/usr/local/lib/python3.13/dist-packages/anthropic-2.16.0.dist-info' '/usr/local/lib/python3.13/dist-packages/lark-1.2.2.dist-info' '/usr/local/lib/python3.13/dist-packages/ijson-3.6.0.dist-info' '/usr/local/lib/python3.13/dist-packages/samples' '/usr/local/lib/python3.13/dist-packages/vllm-0.34.0.dist-info' '/usr/local/lib/python3.13/dist-packages/detect_installer-0.2.1.dist-info' '/usr/local/lib/python3.13/dist-packages/nccl' '/usr/local/lib/python3.13/dist-packages/torchvision.libs' '/usr/local/lib/python3.13/dist-packages/opentelemetry_sdk-1.45.3.dist-info' '/usr/local/lib/python3.13/dist-packages/nvtx-0.2.15.dist-info' '/usr/local/lib/python3.13/dist-packages/detect_installer' '/usr/local/lib/python3.13/dist-packages/nvidia_cutlass_dsl_libs_cu13-4.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/cbor2' '/usr/local/lib/python3.13/dist-packages/instanttensor-0.2.3.dist-info' '/usr/local/lib/python3.13/dist-packages/cuda_tile-1.8.1.dist-info' '/usr/local/lib/python3.13/dist-packages/cudnn' '/usr/local/lib/python3.13/dist-packages/__pycache__' '/usr/local/lib/python3.13/dist-packages/loguru-0.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/mistral_common' '/usr/local/lib/python3.13/dist-packages/mistral_common-1.13.1.dist-info' '/usr/local/lib/python3.13/dist-packages/flashinfer_python-0.7.3.dist-info' '/usr/local/lib/python3.13/dist-packages/build_backend.py' '/usr/local/lib/python3.13/dist-packages/functorch' '/usr/local/lib/python3.13/dist-packages/fastapi_cli' '/usr/local/lib/python3.13/dist-packages/include' '/usr/local/lib/python3.13/dist-packages/ijson.libs' '/usr/local/lib/python3.13/dist-packages/mcp_types-2.3.0.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia' '/usr/local/lib/python3.13/dist-packages/opentelemetry_exporter_otlp_proto_common-1.45.3.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cutlass_dsl_packages.pth' '/usr/local/lib/python3.13/dist-packages/huggingface_hub' '/usr/local/lib/python3.13/dist-packages/xgrammar' '/usr/local/lib/python3.13/dist-packages/cuda_core-1.2.2.dist-info' '/usr/local/lib/python3.13/dist-packages/llguidance-1.7.6.dist-info' '/usr/local/lib/python3.13/dist-packages/cbor2-6.3.0.dist-info' '/usr/local/lib/python3.13/dist-packages/cutile_cache' '/usr/local/lib/python3.13/dist-packages/llvmlite-0.47.0.dist-info' '/usr/local/lib/python3.13/dist-packages/torch_c_dlpack_ext' '/usr/local/lib/python3.13/dist-packages/setproctitle' '/usr/local/lib/python3.13/dist-packages/interegular' '/usr/local/lib/python3.13/dist-packages/pycountry-26.2.16.dist-info' '/usr/local/lib/python3.13/dist-packages/z3_solver-4.15.4.0.dist-info' '/usr/local/lib/python3.13/dist-packages/flashinfer' '/usr/local/lib/python3.13/dist-packages/mcp_types' '/usr/local/lib/python3.13/dist-packages/apache_tvm_ffi-0.1.11.dist-info' '/usr/local/lib/python3.13/dist-packages/torchcodec.libs' '/usr/local/lib/python3.13/dist-packages/triton-3.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_proto-1.45.3.dist-info' '/usr/local/lib/python3.13/dist-packages/llvmlite' '/usr/local/lib/python3.13/dist-packages/quack_kernels-0.6.5.dist-info' '/usr/local/lib/python3.13/dist-packages/mcp' '/usr/local/lib/python3.13/dist-packages/compressed_tensors-0.17.0.dist-info' '/usr/local/lib/python3.13/dist-packages/astor-0.8.1.dist-info' '/usr/local/lib/python3.13/dist-packages/opentelemetry_exporter_otlp_proto_http-1.45.3.dist-info' '/usr/local/lib/python3.13/dist-packages/tokenspeed_triton' '/usr/local/lib/python3.13/dist-packages/nvidia_cutlass_dsl_libs_cu12-4.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/pynvvideocodec-2.0.4.dist-info' '/usr/local/lib/python3.13/dist-packages/lark' '/usr/local/lib/python3.13/dist-packages/sse_starlette' '/usr/local/lib/python3.13/dist-packages/tilelang' '/usr/local/lib/python3.13/dist-packages/pycountry' '/usr/local/lib/python3.13/dist-packages/model_hosting_container_standards' '/usr/local/lib/python3.13/dist-packages/prometheus_fastapi_instrumentator-8.1.0.dist-info' '/usr/local/lib/python3.13/dist-packages/cuda' '/usr/local/lib/python3.13/dist-packages/build_utils.py' '/usr/local/lib/python3.13/dist-packages/nvtx' '/usr/local/lib/python3.13/dist-packages/nvidia_cusparselt_cu13-0.8.1.dist-info' '/usr/local/lib/python3.13/dist-packages/pybase64-1.5.2.dist-info' '/usr/local/lib/python3.13/dist-packages/nccl_extensions-0.2.0.dist-info' '/usr/local/lib/python3.13/dist-packages/rich_toolkit' '/usr/local/lib/python3.13/dist-packages/torchcodec' '/usr/local/lib/python3.13/dist-packages/tvm_ffi' '/usr/local/lib/python3.13/dist-packages/nccl4py-0.7.0.dist-info' '/usr/local/lib/python3.13/dist-packages/agent_detector-2.0.0.dist-info' '/usr/local/lib/python3.13/dist-packages/ijson' '/usr/local/lib/python3.13/dist-packages/lmformatenforcer' '/usr/local/lib/python3.13/dist-packages/fastapi_cli-0.0.34.dist-info' '/usr/local/lib/python3.13/dist-packages/fastar-0.12.0.dist-info' '/usr/local/lib/python3.13/dist-packages/msgspec-0.23.0.dist-info' '/usr/local/lib/python3.13/dist-packages/interegular-0.3.3.dist-info' '/usr/local/lib/python3.13/dist-packages/rignore' '/usr/local/lib/python3.13/dist-packages/opentelemetry_semantic_conventions_ai-0.5.1.dist-info' '/usr/local/lib/python3.13/dist-packages/sse_starlette-3.7.1.dist-info' '/usr/local/lib/python3.13/dist-packages/quack' '/usr/local/lib/python3.13/dist-packages/opentelemetry_semantic_conventions-0.66b3.dist-info' '/usr/local/lib/python3.13/dist-packages/depyf' '/usr/local/lib/python3.13/dist-packages/fastapi_cloud_cli-0.28.1.dist-info' '/usr/local/lib/python3.13/dist-packages/prometheus_fastapi_instrumentator' '/usr/local/lib/python3.13/dist-packages/tokenspeed_mla' '/usr/local/lib/python3.13/dist-packages/torch-2.14.0.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cudnn_cu13-9.24.0.43.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cutlass_dsl-4.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/outlines_core' '/usr/local/lib/python3.13/dist-packages/mcp-2.3.0.dist-info' '/usr/local/lib/python3.13/dist-packages/openai_harmony' '/usr/local/lib/python3.13/dist-packages/supervisor-4.3.0.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cutlass_dsl_libs_base-4.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/model_hosting_container_standards-0.1.16.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_nccl_cu13-2.30.7.dist-info' '/usr/local/lib/python3.13/dist-packages/setproctitle-1.3.8.dist-info' '/usr/local/lib/python3.13/dist-packages/nvidia_cutlass_dsl_libs_core-4.8.0.dist-info' '/usr/local/lib/python3.13/dist-packages/torchvision' '/usr/local/lib/python3.13/dist-packages/fastapi_cloud_cli' '/usr/local/lib/python3.13/dist-packages/msgspec' '/usr/local/bin/torchfrtrace' '/usr/local/bin/torchrun' '/usr/local/bin/numba' '/usr/local/bin/json-playground' '/usr/local/bin/supervisorctl' '/usr/local/bin/fastapi' '/usr/local/bin/pidproxy' '/usr/local/bin/tvm-ffi-stubgen' '/usr/local/bin/z3' '/usr/local/bin/pybase64' '/usr/local/bin/vllm' '/usr/local/bin/cutile-cache' '/usr/local/bin/cbor2' '/usr/local/bin/hf' '/usr/local/bin/standard-supervisor' '/usr/local/bin/tvm-ffi-config' '/usr/local/bin/tiny-agents' '/usr/local/bin/mistral_common' '/usr/local/bin/generate-supervisor-config' '/usr/local/bin/agent-detector' '/usr/local/bin/flashinfer' '/usr/local/bin/mcp' '/usr/local/bin/proton-viewer' '/usr/local/bin/detect-installer-test' '/usr/local/bin/echo_supervisord_conf' '/usr/local/bin/supervisord' '/usr/local/bin/run-iket' '/usr/local/bin/proton'\n"}
+,{"stream_name":"stdout","time":3.424075403,"data":"+ tar xf /kaggle/input/notebooks/tukhtakhunovamir/soup-overlay/overlay.tar -C /\n"}
+,{"stream_name":"stdout","time":73.409230142,"data":"[serve +   71.9s] overlay_unpacked\n"}
+,{"stream_name":"stdout","time":397.875272914,"data":"baseline ready in 396.6 s\n"}
+,{"stream_name":"stdout","time":397.875809494,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stderr","time":399.08291295,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":515.472264361,"data":"{\"quality_acc\": 0.7533333333333333, \"n\": 300, \"by_source\": {\"gsm8k\": 0.94, \"cruxeval\": 0.76, \"triviaqa\": 0.56}}\n"}
+,{"stream_name":"stdout","time":515.700930845,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stdout","time":915.494415393,"data":"{\"quality_acc\": 0.755, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.9425, \"cruxeval\": 0.6533333333333333, \"triviaqa\": 0.6066666666666667}}\n"}
+,{"stream_name":"stderr","time":926.434415659,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":953.505737634,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":953.547569734,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":1258.106824425,"data":"   S3: 13 requests, {'ok': 13}, took 305 s\n"}
+,{"stream_name":"stdout","time":1263.107452649,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":1528.590544016,"data":"   S1: 252 requests, {'ok': 252}, took 265 s\n"}
+,{"stream_name":"stdout","time":1533.603290095,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":1824.424038159,"data":"   S2: 64 requests, {'ok': 64}, took 291 s\n"}
+,{"stream_name":"stdout","time":1829.442030332,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":1965.149295588,"data":"   S4: 134 requests, {'ok': 134}, took 136 s\n"}
+,{"stream_name":"stdout","time":1970.161495578,"data":"saved /kaggle/working/baseline/run.json; now: python score.py --run /kaggle/working/baseline/run.json\n"}
+,{"stream_name":"stdout","time":1975.647184821,"data":"baseline      requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":1975.647227317,"data":"S1        252    220     55.00       0     0.53/3.39           128/132             33.4\n"}
+,{"stream_name":"stdout","time":1975.647233422,"data":"S2         64     33      3.30       0   142.01/270.49        1186/1495           205.2\n"}
+,{"stream_name":"stdout","time":1975.647237938,"data":"S3         13     12      2.40       0     0.22/0.29            45/50              22.9\n"}
+,{"stream_name":"stdout","time":1975.647255054,"data":"S4        134    116     58.00       0     0.48/0.89           146/168             39.5\n"}
+,{"stream_name":"stdout","time":1975.64725885,"data":"S1: 55.00 good/min vs 54.50 for the baseline -\u003e x1.01\n"}
+,{"stream_name":"stdout","time":1975.647262496,"data":"S2: 3.30 good/min vs 3.30 for the baseline -\u003e x1.00\n"}
+,{"stream_name":"stdout","time":1975.647265952,"data":"S3: 2.40 good/min vs 2.20 for the baseline -\u003e x1.09\n"}
+,{"stream_name":"stdout","time":1975.647269437,"data":"S4: 58.00 good/min vs 55.00 for the baseline -\u003e x1.05\n"}
+,{"stream_name":"stdout","time":1975.647273435,"data":"errors E = 0.0%; quality: 75.3% vs 75.3% for the baseline -\u003e passes\n"}
+,{"stream_name":"stdout","time":1975.647276779,"data":"SCORE: +3.2 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":1975.647280008,"data":"\n"}
+,{"stream_name":"stdout","time":1976.975577636,"data":"Starting arm stack-short (seed 251)\n"}
+,{"stream_name":"stdout","time":1976.975610219,"data":"Running /usr/bin/python3 -c\n"}
+,{"stream_name":"stdout","time":1979.309370975,"data":"[serve +    2.2s] vllm_already_installed\n"}
+,{"stream_name":"stdout","time":1979.310585569,"data":"[serve +    2.2s] flashinfer_gate_patched\n"}
+,{"stream_name":"stdout","time":1979.311560264,"data":"[serve +    2.2s] libcuda_linked\n"}
+,{"stream_name":"stdout","time":1979.31213954,"data":"+ tar xzf /kaggle/input/datasets/tukhtakhunovamir/soup-tools/caches_8b.tgz -C /root/.cache\n"}
+,{"stream_name":"stdout","time":1981.616818128,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/\n"}
+,{"stream_name":"stdout","time":1981.624350437,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/sampling/sampling.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/sampling/\n"}
+,{"stream_name":"stdout","time":1981.629982732,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/\n"}
+,{"stream_name":"stdout","time":1981.635165111,"data":"[serve +    4.5s] cache_restored\n"}
+,{"stream_name":"stdout","time":1981.645902591,"data":"Purged FP16 eagle_head cache: /root/.cache/vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292\n"}
+,{"stream_name":"stdout","time":2034.582399599,"data":"[serve +   57.5s] target_staged\n"}
+,{"stream_name":"stdout","time":2046.818873781,"data":"[serve +   69.7s] draft_w8_staged\n"}
+,{"stream_name":"stdout","time":2046.819125631,"data":"[serve +   69.7s] weights_done\n"}
+,{"stream_name":"stdout","time":2462.218490887,"data":"[serve +  485.1s] engine_ready\n"}
+,{"stream_name":"stdout","time":2462.223390794,"data":"[serve +  485.1s] ready\n"}
+,{"stream_name":"stdout","time":2462.742690973,"data":"stack-short ready in 485.1 s\n"}
+,{"stream_name":"stdout","time":2462.746304242,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stdout","time":2520.661039592,"data":"{\"quality_acc\": 0.7366666666666667, \"n\": 300, \"by_source\": {\"gsm8k\": 0.9, \"cruxeval\": 0.77, \"triviaqa\": 0.54}}\n"}
+,{"stream_name":"stdout","time":2520.830627265,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stdout","time":2713.753928905,"data":"{\"quality_acc\": 0.76, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.9475, \"cruxeval\": 0.6766666666666666, \"triviaqa\": 0.5933333333333334}}\n"}
+,{"stream_name":"stdout","time":2742.940674898,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":2742.983721347,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":3043.993972759,"data":"   S3: 66 requests, {'ok': 66}, took 301 s\n"}
+,{"stream_name":"stdout","time":3049.002237014,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":3295.857272641,"data":"   S1: 653 requests, {'ok': 653}, took 247 s\n"}
+,{"stream_name":"stdout","time":3300.898658466,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":3422.19585088,"data":"   S2: 64 requests, {'ok': 64}, took 121 s\n"}
+,{"stream_name":"stdout","time":3427.229690154,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":3547.420495511,"data":"   S4: 267 requests, {'ok': 267}, took 120 s\n"}
+,{"stream_name":"stdout","time":3552.476278722,"data":"saved /kaggle/working/stack-short/run.json; now: python score.py --run /kaggle/working/stack-short/run.json\n"}
+,{"stream_name":"stdout","time":3554.018024853,"data":"stack-short      requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":3554.018052228,"data":"S1        653    621    155.25       0     0.35/1.04            46/54              12.0\n"}
+,{"stream_name":"stdout","time":3554.018058246,"data":"S2         64     64      6.40       0    57.81/114.26         128/299             71.5\n"}
+,{"stream_name":"stdout","time":3554.018062811,"data":"S3         66     65     13.00       0     0.17/0.25             9/10               4.7\n"}
+,{"stream_name":"stdout","time":3554.018067015,"data":"S4        267    266    133.00       0     0.37/0.72            61/83              14.7\n"}
+,{"stream_name":"stdout","time":3554.018071455,"data":"S1: 155.25 good/min vs 54.50 for the baseline -\u003e x2.85\n"}
+,{"stream_name":"stdout","time":3554.018082426,"data":"S2: 6.40 good/min vs 3.30 for the baseline -\u003e x1.94\n"}
+,{"stream_name":"stdout","time":3554.018085633,"data":"S3: 13.00 good/min vs 2.20 for the baseline -\u003e x5.91\n"}
+,{"stream_name":"stdout","time":3554.018088455,"data":"S4: 133.00 good/min vs 55.00 for the baseline -\u003e x2.42\n"}
+,{"stream_name":"stdout","time":3554.018091451,"data":"errors E = 0.0%; quality: 73.7% vs 75.3% for the baseline -\u003e passes\n"}
+,{"stream_name":"stdout","time":3554.018094425,"data":"SCORE: +189.8 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":3554.018097463,"data":"\n"}
+,{"stream_name":"stdout","time":3554.161823055,"data":"stack-short same-worker baseline      requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":3554.161853012,"data":"S1        653    621    155.25       0     0.35/1.04            46/54              12.0\n"}
+,{"stream_name":"stdout","time":3554.161878672,"data":"S2         64     64      6.40       0    57.81/114.26         128/299             71.5\n"}
+,{"stream_name":"stdout","time":3554.161890979,"data":"S3         66     65     13.00       0     0.17/0.25             9/10               4.7\n"}
+,{"stream_name":"stdout","time":3554.161893624,"data":"S4        267    266    133.00       0     0.37/0.72            61/83              14.7\n"}
+,{"stream_name":"stdout","time":3554.161895921,"data":"baseline in the same session:\n"}
+,{"stream_name":"stdout","time":3554.161898206,"data":"     requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":3554.161900588,"data":"S1        252    220     55.00       0     0.53/3.39           128/132             33.4\n"}
+,{"stream_name":"stdout","time":3554.161902938,"data":"S2         64     33      3.30       0   142.01/270.49        1186/1495           205.2\n"}
+,{"stream_name":"stdout","time":3554.161905329,"data":"S3         13     12      2.40       0     0.22/0.29            45/50              22.9\n"}
+,{"stream_name":"stdout","time":3554.161907613,"data":"S4        134    116     58.00       0     0.48/0.89           146/168             39.5\n"}
+,{"stream_name":"stdout","time":3554.161909996,"data":"S1: 155.25 good/min vs 55.00 for the baseline -\u003e x2.82\n"}
+,{"stream_name":"stdout","time":3554.161912779,"data":"S2: 6.40 good/min vs 3.30 for the baseline -\u003e x1.94\n"}
+,{"stream_name":"stdout","time":3554.161915035,"data":"S3: 13.00 good/min vs 2.40 for the baseline -\u003e x5.42\n"}
+,{"stream_name":"stdout","time":3554.161917344,"data":"S4: 133.00 good/min vs 58.00 for the baseline -\u003e x2.29\n"}
+,{"stream_name":"stdout","time":3554.161919615,"data":"errors E = 0.0%; quality: 76.0% vs 75.5% for the baseline -\u003e passes\n"}
+,{"stream_name":"stdout","time":3554.161921916,"data":"SCORE: +180.9 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":3554.161924144,"data":"\n"}
+,{"stream_name":"stdout","time":3555.214635753,"data":"Starting arm stack-short-k4 (seed 251)\n"}
+,{"stream_name":"stdout","time":3555.214666128,"data":"Running /usr/bin/python3 -c\n"}
+,{"stream_name":"stdout","time":3555.500661749,"data":"[serve +    0.2s] target_staged\n"}
+,{"stream_name":"stdout","time":3555.501145062,"data":"[serve +    0.2s] draft_w8_staged\n"}
+,{"stream_name":"stdout","time":3555.501714896,"data":"[serve +    0.2s] weights_done\n"}
+,{"stream_name":"stdout","time":3557.168327215,"data":"[serve +    1.8s] vllm_already_installed\n"}
+,{"stream_name":"stdout","time":3557.169112022,"data":"[serve +    1.8s] flashinfer_gate_patched\n"}
+,{"stream_name":"stdout","time":3557.169929822,"data":"[serve +    1.8s] libcuda_linked\n"}
+,{"stream_name":"stdout","time":3557.170568853,"data":"+ tar xzf /kaggle/input/datasets/tukhtakhunovamir/soup-tools/caches_8b.tgz -C /root/.cache\n"}
+,{"stream_name":"stdout","time":3558.990463149,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/\n"}
+,{"stream_name":"stdout","time":3558.995734329,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/sampling/sampling.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/sampling/\n"}
+,{"stream_name":"stdout","time":3558.999856114,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/\n"}
+,{"stream_name":"stdout","time":3559.00422333,"data":"[serve +    3.7s] cache_restored\n"}
+,{"stream_name":"stdout","time":3559.008938821,"data":"Purged FP16 eagle_head cache: /root/.cache/vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292\n"}
+,{"stream_name":"stdout","time":3800.273062908,"data":"[serve +  244.9s] engine_ready\n"}
+,{"stream_name":"stdout","time":3800.277997448,"data":"[serve +  244.9s] ready\n"}
+,{"stream_name":"stdout","time":3801.008448491,"data":"stack-short-k4 ready in 244.9 s\n"}
+,{"stream_name":"stdout","time":3801.016577698,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stdout","time":3859.771262744,"data":"{\"quality_acc\": 0.7333333333333333, \"n\": 300, \"by_source\": {\"gsm8k\": 0.91, \"cruxeval\": 0.76, \"triviaqa\": 0.53}}\n"}
+,{"stream_name":"stdout","time":3859.976695879,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stdout","time":4055.160699005,"data":"{\"quality_acc\": 0.758, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.9475, \"cruxeval\": 0.67, \"triviaqa\": 0.5933333333333334}}\n"}
+,{"stream_name":"stdout","time":4083.880935257,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":4083.921493434,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":4388.533501831,"data":"   S3: 66 requests, {'ok': 66}, took 305 s\n"}
+,{"stream_name":"stdout","time":4393.543200403,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":4639.911160944,"data":"   S1: 650 requests, {'ok': 650}, took 246 s\n"}
+,{"stream_name":"stdout","time":4644.948142729,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":4767.433544983,"data":"   S2: 64 requests, {'ok': 64}, took 122 s\n"}
+,{"stream_name":"stdout","time":4772.464074683,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":4892.649258489,"data":"   S4: 264 requests, {'ok': 264}, took 120 s\n"}
+,{"stream_name":"stdout","time":4897.702527971,"data":"saved /kaggle/working/stack-short-k4/run.json; now: python score.py --run /kaggle/working/stack-short-k4/run.json\n"}
+,{"stream_name":"stdout","time":4899.582125682,"data":"stack-short-k4      requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":4899.582172743,"data":"S1        650    618    154.50       0     0.35/0.91            47/54              12.1\n"}
+,{"stream_name":"stdout","time":4899.58217791,"data":"S2         64     64      6.40       0    58.30/115.35         129/300             72.0\n"}
+,{"stream_name":"stdout","time":4899.582181538,"data":"S3         66     65     13.00       0     0.18/0.25             9/11               4.8\n"}
+,{"stream_name":"stdout","time":4899.582185005,"data":"S4        264    263    131.50       0     0.37/0.69            61/84              15.0\n"}
+,{"stream_name":"stdout","time":4899.582188301,"data":"S1: 154.50 good/min vs 54.50 for the baseline -\u003e x2.83\n"}
+,{"stream_name":"stdout","time":4899.582191791,"data":"S2: 6.40 good/min vs 3.30 for the baseline -\u003e x1.94\n"}
+,{"stream_name":"stdout","time":4899.582204021,"data":"S3: 13.00 good/min vs 2.20 for the baseline -\u003e x5.91\n"}
+,{"stream_name":"stdout","time":4899.582206963,"data":"S4: 131.50 good/min vs 55.00 for the baseline -\u003e x2.39\n"}
+,{"stream_name":"stdout","time":4899.582209594,"data":"errors E = 0.0%; quality: 73.3% vs 75.3% for the baseline -\u003e passes\n"}
+,{"stream_name":"stdout","time":4899.582212308,"data":"SCORE: +188.6 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":4899.5822149,"data":"\n"}
+,{"stream_name":"stdout","time":4899.734643303,"data":"stack-short-k4 same-worker baseline      requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":4899.734673102,"data":"S1        650    618    154.50       0     0.35/0.91            47/54              12.1\n"}
+,{"stream_name":"stdout","time":4899.734678206,"data":"S2         64     64      6.40       0    58.30/115.35         129/300             72.0\n"}
+,{"stream_name":"stdout","time":4899.734682363,"data":"S3         66     65     13.00       0     0.18/0.25             9/11               4.8\n"}
+,{"stream_name":"stdout","time":4899.73468649,"data":"S4        264    263    131.50       0     0.37/0.69            61/84              15.0\n"}
+,{"stream_name":"stdout","time":4899.734690383,"data":"baseline in the same session:\n"}
+,{"stream_name":"stdout","time":4899.734694298,"data":"     requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":4899.734698163,"data":"S1        252    220     55.00       0     0.53/3.39           128/132             33.4\n"}
+,{"stream_name":"stdout","time":4899.734702045,"data":"S2         64     33      3.30       0   142.01/270.49        1186/1495           205.2\n"}
+,{"stream_name":"stdout","time":4899.734705955,"data":"S3         13     12      2.40       0     0.22/0.29            45/50              22.9\n"}
+,{"stream_name":"stdout","time":4899.734709825,"data":"S4        134    116     58.00       0     0.48/0.89           146/168             39.5\n"}
+,{"stream_name":"stdout","time":4899.734713725,"data":"S1: 154.50 good/min vs 55.00 for the baseline -\u003e x2.81\n"}
+,{"stream_name":"stdout","time":4899.734723578,"data":"S2: 6.40 good/min vs 3.30 for the baseline -\u003e x1.94\n"}
+,{"stream_name":"stdout","time":4899.734726854,"data":"S3: 13.00 good/min vs 2.40 for the baseline -\u003e x5.42\n"}
+,{"stream_name":"stdout","time":4899.734729471,"data":"S4: 131.50 good/min vs 58.00 for the baseline -\u003e x2.27\n"}
+,{"stream_name":"stdout","time":4899.734732107,"data":"errors E = 0.0%; quality: 75.8% vs 75.5% for the baseline -\u003e passes\n"}
+,{"stream_name":"stdout","time":4899.734734726,"data":"SCORE: +179.7 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":4899.73473737,"data":"\n"}
+,{"stream_name":"stdout","time":4901.154595104,"data":"Starting arm stack-short-w8head (seed 251)\n"}
+,{"stream_name":"stdout","time":4901.154623095,"data":"Running /usr/bin/python3 -c\n"}
+,{"stream_name":"stdout","time":4901.474678646,"data":"[serve +    0.2s] target_staged\n"}
+,{"stream_name":"stdout","time":4903.243741211,"data":"[serve +    1.9s] vllm_already_installed\n"}
+,{"stream_name":"stdout","time":4903.244706259,"data":"[serve +    1.9s] flashinfer_gate_patched\n"}
+,{"stream_name":"stdout","time":4903.245844185,"data":"[serve +    1.9s] libcuda_linked\n"}
+,{"stream_name":"stdout","time":4903.246714432,"data":"+ tar xzf /kaggle/input/datasets/tukhtakhunovamir/soup-tools/caches_8b.tgz -C /root/.cache\n"}
+,{"stream_name":"stdout","time":4905.984209485,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/\n"}
+,{"stream_name":"stdout","time":4905.993199539,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/sampling/sampling.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/sampling/\n"}
+,{"stream_name":"stdout","time":4905.999825849,"data":"+ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/\n"}
+,{"stream_name":"stdout","time":4906.006737217,"data":"[serve +    4.7s] cache_restored\n"}
+,{"stream_name":"stdout","time":4906.015756313,"data":"Purged FP16 eagle_head cache: /root/.cache/vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292\n"}
+,{"stream_name":"stdout","time":4918.595573138,"data":"[serve +   17.3s] target_w8head_ready\n"}
+,{"stream_name":"stdout","time":4918.596078396,"data":"[serve +   17.3s] draft_w8_staged\n"}
+,{"stream_name":"stdout","time":4918.596210221,"data":"[serve +   17.3s] weights_done\n"}
+,{"stream_name":"stdout","time":5165.890499154,"data":"[serve +  264.6s] engine_ready\n"}
+,{"stream_name":"stdout","time":5165.894552182,"data":"[serve +  264.6s] ready\n"}
+,{"stream_name":"stdout","time":5166.392265253,"data":"stack-short-w8head ready in 264.6 s\n"}
+,{"stream_name":"stdout","time":5166.393401521,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stdout","time":5222.991264563,"data":"{\"quality_acc\": 0.74, \"n\": 300, \"by_source\": {\"gsm8k\": 0.91, \"cruxeval\": 0.77, \"triviaqa\": 0.54}}\n"}
+,{"stream_name":"stdout","time":5223.198269764,"data":"Running /usr/bin/python3 /kaggle/input/datasets/tukhtakhunovamir/soup-tools/quality.py\n"}
+,{"stream_name":"stdout","time":5411.740583001,"data":"{\"quality_acc\": 0.756, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.9475, \"cruxeval\": 0.6633333333333333, \"triviaqa\": 0.5933333333333334}}\n"}
+,{"stream_name":"stdout","time":5439.723671673,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":5439.767758198,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":5740.643438241,"data":"   S3: 71 requests, {'ok': 71}, took 301 s\n"}
+,{"stream_name":"stdout","time":5745.6502009,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":5993.032372903,"data":"   S1: 665 requests, {'ok': 665}, took 247 s\n"}
+,{"stream_name":"stdout","time":5998.055612831,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":6119.076229354,"data":"   S2: 64 requests, {'ok': 64}, took 121 s\n"}
+,{"stream_name":"stdout","time":6124.117607664,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":6244.318484835,"data":"   S4: 271 requests, {'ok': 271}, took 120 s\n"}
+,{"stream_name":"stdout","time":6249.372648221,"data":"saved /kaggle/working/stack-short-w8head/run.json; now: python score.py --run /kaggle/working/stack-short-w8head/run.json\n"}
+,{"stream_name":"stdout","time":6250.896992371,"data":"stack-short-w8head      requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":6250.897034068,"data":"S1        665    633    158.25       0     0.35/0.87            46/53              12.0\n"}
+,{"stream_name":"stdout","time":6250.897040305,"data":"S2         64     64      6.40       0    57.72/114.02         127/298             71.4\n"}
+,{"stream_name":"stdout","time":6250.897044366,"data":"S3         71     70     14.00       0     0.18/0.25             8/10               4.3\n"}
+,{"stream_name":"stdout","time":6250.89704843,"data":"S4        271    271    135.50       0     0.37/0.70            58/82              14.4\n"}
+,{"stream_name":"stdout","time":6250.897052069,"data":"S1: 158.25 good/min vs 54.50 for the baseline -\u003e x2.90\n"}
+,{"stream_name":"stdout","time":6250.897055898,"data":"S2: 6.40 good/min vs 3.30 for the baseline -\u003e x1.94\n"}
+,{"stream_name":"stdout","time":6250.897059298,"data":"S3: 14.00 good/min vs 2.20 for the baseline -\u003e x6.36\n"}
+,{"stream_name":"stdout","time":6250.897062713,"data":"S4: 135.50 good/min vs 55.00 for the baseline -\u003e x2.46\n"}
+,{"stream_name":"stdout","time":6250.897066102,"data":"errors E = 0.0%; quality: 74.0% vs 75.3% for the baseline -\u003e passes\n"}
+,{"stream_name":"stdout","time":6250.897069598,"data":"SCORE: +197.2 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":6250.897072965,"data":"\n"}
+,{"stream_name":"stdout","time":6251.043272937,"data":"stack-short-w8head same-worker baseline      requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":6251.043302337,"data":"S1        665    633    158.25       0     0.35/0.87            46/53              12.0\n"}
+,{"stream_name":"stdout","time":6251.043307015,"data":"S2         64     64      6.40       0    57.72/114.02         127/298             71.4\n"}
+,{"stream_name":"stdout","time":6251.043310671,"data":"S3         71     70     14.00       0     0.18/0.25             8/10               4.3\n"}
+,{"stream_name":"stdout","time":6251.043320011,"data":"S4        271    271    135.50       0     0.37/0.70            58/82              14.4\n"}
+,{"stream_name":"stdout","time":6251.043323647,"data":"baseline in the same session:\n"}
+,{"stream_name":"stdout","time":6251.043326143,"data":"     requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\n"}
+,{"stream_name":"stdout","time":6251.043328511,"data":"S1        252    220     55.00       0     0.53/3.39           128/132             33.4\n"}
+,{"stream_name":"stdout","time":6251.043331065,"data":"S2         64     33      3.30       0   142.01/270.49        1186/1495           205.2\n"}
+,{"stream_name":"stdout","time":6251.043333477,"data":"S3         13     12      2.40       0     0.22/0.29            45/50              22.9\n"}
+,{"stream_name":"stdout","time":6251.043335781,"data":"S4        134    116     58.00       0     0.48/0.89           146/168             39.5\n"}
+,{"stream_name":"stdout","time":6251.043338129,"data":"S1: 158.25 good/min vs 55.00 for the baseline -\u003e x2.88\n"}
+,{"stream_name":"stdout","time":6251.043340754,"data":"S2: 6.40 good/min vs 3.30 for the baseline -\u003e x1.94\n"}
+,{"stream_name":"stdout","time":6251.04334313,"data":"S3: 14.00 good/min vs 2.40 for the baseline -\u003e x5.83\n"}
+,{"stream_name":"stdout","time":6251.043345845,"data":"S4: 135.50 good/min vs 58.00 for the baseline -\u003e x2.34\n"}
+,{"stream_name":"stdout","time":6251.043348144,"data":"errors E = 0.0%; quality: 75.6% vs 75.5% for the baseline -\u003e passes\n"}
+,{"stream_name":"stdout","time":6251.04335954,"data":"SCORE: +188.0 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":6251.043361981,"data":"\n"}
+,{"stream_name":"stdout","time":6273.349102066,"data":"Saved superstack caches: 112643530 bytes\n"}
+,{"stream_name":"stdout","time":6283.266869043,"data":"Saved humming cubin cache: 6772846 bytes\n"}
+,{"stream_name":"stderr","time":6285.384971903,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6285.384996406,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6285.56386682,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6285.563890733,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6286.518271589,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6287.478775104,"data":"[NbConvertApp] Writing 352914 bytes to __results__.html\n"}
+]

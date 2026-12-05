@@ -1,0 +1,32 @@
+[
+ {
+  "name": "p_tp2",
+  "serve_args": "--preset 8b --engine-args '--profiler-config.profiler torch --profiler-config.torch_profiler_dir /kaggle/working/trace --profiler-config.torch_profiler_with_stack false'",
+  "benches": [
+   "prof:8:--mode conc --clients 32 --plen 1200 --sys 400 --out 250 --secs 70",
+   "prof:6:--mode conc --clients 32 --plen 300 --out 400 --secs 60",
+   "prof:6:--mode single --n 3 --plen 300 --out 512"
+  ]
+ },
+ {
+  "name": "tp2",
+  "serve_args": "--preset 8b",
+  "benches": [
+   "--mode conc --clients 32 --plen 300 --out 300 --secs 60",
+   "--mode conc --clients 32 --plen 1200 --sys 400 --out 250 --secs 60",
+   "--mode single --n 2 --plen 300 --out 512"
+  ]
+ },
+ {
+  "name": "tp2_LL",
+  "serve_args": "--preset 8b",
+  "env": {
+   "NCCL_PROTO": "LL"
+  },
+  "benches": [
+   "--mode conc --clients 32 --plen 300 --out 300 --secs 60",
+   "--mode conc --clients 32 --plen 1200 --sys 400 --out 250 --secs 60",
+   "--mode single --n 2 --plen 300 --out 512"
+  ]
+ }
+]

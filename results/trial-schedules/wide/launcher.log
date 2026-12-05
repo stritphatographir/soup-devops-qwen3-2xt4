@@ -1,0 +1,13 @@
+[serve +    1.1s] target_staged
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 184.39it/s]
+[serve +    2.1s] vllm_already_installed
+[serve +    2.1s] flashinfer_gate_patched
+[serve +    2.1s] libcuda_linked
++ tar xzf /kaggle/input/datasets/tukhtakhunovamir/soup-tools/caches_8b.tgz -C /root/.cache
++ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/single_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False/
++ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/sampling/sampling.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/sampling/
++ cp /root/.cache/flashinfer/0.7.3/75/cached_ops/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal.so /usr/local/lib/python3.13/dist-packages/flashinfer/data/aot/batch_prefill_with_kv_cache_dtype_q_f16_dtype_kv_f16_dtype_o_f16_dtype_idx_i32_head_dim_qk_128_head_dim_vo_128_posenc_0_use_swa_False_use_logits_cap_False_f16qk_False_kv_stride_equal/
+[serve +    3.9s] cache_restored
+[serve +    7.8s] weights_done
+[serve +  222.0s] engine_ready
+[serve +  222.0s] ready

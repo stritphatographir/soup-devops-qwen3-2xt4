@@ -1,0 +1,292 @@
+{
+  "head": {
+    "repo": "RedHatAI/Qwen3-8B-speculator.eagle3",
+    "rev": "08610ffa01dd9f16731fe8f627b85905b6aa51c4",
+    "dir": "eagle3",
+    "sha256": {
+      "config.json": "84870e0313ac492b78fd0d96de0f1e2958c230a32ca47d0295158f9d3c21981a",
+      "eagle3.py": "51a594450e6b67065e7902fbf50f550e294c9958703bead20d864f19612430b9",
+      "model.safetensors": "ca1fa9bba3eaa6a42848d6f7aede55ec0cc3a72e23381ee58afb8d594917a69a"
+    }
+  },
+  "preset": {
+    "dataset": "tukhtakhunovamir/soup-qwen3-8b-mixed",
+    "manifest": "8b-weight-sha256.json",
+    "name": "qwen3-8b",
+    "cache": "caches_8b.tgz",
+    "dir": "mixed-blocks-local",
+    "engine": "--max-num-seqs 64 --compilation-config.max_cudagraph_capture_size 128"
+  },
+  "arms": {
+    "release": {
+      "skip": false,
+      "flags": [],
+      "graph_cap": 128,
+      "schedule": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          5,
+          32,
+          2
+        ],
+        [
+          33,
+          4096,
+          1
+        ]
+      ],
+      "speculative_config": {
+        "model": "/tmp/models/eagle3",
+        "num_speculative_tokens": 3,
+        "num_speculative_tokens_per_batch_size": [
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            5,
+            32,
+            2
+          ],
+          [
+            33,
+            4096,
+            1
+          ]
+        ],
+        "use_local_argmax_reduction": true,
+        "attention_backend": "TRITON_ATTN"
+      },
+      "engine": [
+        "vllm",
+        "serve",
+        "/tmp/models/mixed-blocks-local",
+        "--served-model-name",
+        "qwen3-8b",
+        "--dtype",
+        "half",
+        "--max-model-len",
+        "16384",
+        "--attention-backend",
+        "FLASHINFER",
+        "--gpu-memory-utilization",
+        "0.94",
+        "--tensor-parallel-size",
+        "2",
+        "--port",
+        "8001",
+        "--disable-custom-all-reduce",
+        "--max-num-seqs",
+        "64",
+        "--compilation-config.max_cudagraph_capture_size",
+        "128",
+        "--speculative-config",
+        "{\"model\": \"/tmp/models/eagle3\", \"num_speculative_tokens\": 3, \"num_speculative_tokens_per_batch_size\": [[1, 4, 3], [5, 32, 2], [33, 4096, 1]], \"use_local_argmax_reduction\": true, \"attention_backend\": \"TRITON_ATTN\"}"
+      ],
+      "router": [
+        "/usr/bin/python3",
+        "/kaggle/input/datasets/tukhtakhunovamir/soup-tools/router.py",
+        "--port",
+        "8000",
+        "--backends",
+        "tp2=http://127.0.0.1:8001",
+        "--policy",
+        "single",
+        "--queue-order",
+        "sjf",
+        "--long-chars",
+        "8000",
+        "--prefix-cache-entries",
+        "4096",
+        "--long-prefills",
+        "8",
+        "--long-mode",
+        "group"
+      ]
+    },
+    "short": {
+      "skip": false,
+      "flags": [
+        "--spec-json={\"model\":\"/tmp/models/eagle3\",\"num_speculative_tokens\":3,\"num_speculative_tokens_per_batch_size\":[[1,4,3],[5,16,2],[17,4096,1]],\"use_local_argmax_reduction\":true,\"attention_backend\":\"TRITON_ATTN\"}"
+      ],
+      "graph_cap": 128,
+      "schedule": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          5,
+          16,
+          2
+        ],
+        [
+          17,
+          4096,
+          1
+        ]
+      ],
+      "speculative_config": {
+        "model": "/tmp/models/eagle3",
+        "num_speculative_tokens": 3,
+        "num_speculative_tokens_per_batch_size": [
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            5,
+            16,
+            2
+          ],
+          [
+            17,
+            4096,
+            1
+          ]
+        ],
+        "use_local_argmax_reduction": true,
+        "attention_backend": "TRITON_ATTN"
+      },
+      "engine": [
+        "vllm",
+        "serve",
+        "/tmp/models/mixed-blocks-local",
+        "--served-model-name",
+        "qwen3-8b",
+        "--dtype",
+        "half",
+        "--max-model-len",
+        "16384",
+        "--attention-backend",
+        "FLASHINFER",
+        "--gpu-memory-utilization",
+        "0.94",
+        "--tensor-parallel-size",
+        "2",
+        "--port",
+        "8001",
+        "--disable-custom-all-reduce",
+        "--max-num-seqs",
+        "64",
+        "--compilation-config.max_cudagraph_capture_size",
+        "128",
+        "--speculative-config",
+        "{\"model\":\"/tmp/models/eagle3\",\"num_speculative_tokens\":3,\"num_speculative_tokens_per_batch_size\":[[1,4,3],[5,16,2],[17,4096,1]],\"use_local_argmax_reduction\":true,\"attention_backend\":\"TRITON_ATTN\"}"
+      ],
+      "router": [
+        "/usr/bin/python3",
+        "/kaggle/input/datasets/tukhtakhunovamir/soup-tools/router.py",
+        "--port",
+        "8000",
+        "--backends",
+        "tp2=http://127.0.0.1:8001",
+        "--policy",
+        "single",
+        "--queue-order",
+        "sjf",
+        "--long-chars",
+        "8000",
+        "--prefix-cache-entries",
+        "4096",
+        "--long-prefills",
+        "8",
+        "--long-mode",
+        "group"
+      ]
+    },
+    "wide": {
+      "skip": false,
+      "flags": [
+        "--spec-json={\"model\":\"/tmp/models/eagle3\",\"num_speculative_tokens\":3,\"num_speculative_tokens_per_batch_size\":[[1,32,3],[33,4096,2]],\"use_local_argmax_reduction\":true,\"attention_backend\":\"TRITON_ATTN\"}",
+        "--engine-args=--compilation-config.max_cudagraph_capture_size 192"
+      ],
+      "graph_cap": 192,
+      "schedule": [
+        [
+          1,
+          32,
+          3
+        ],
+        [
+          33,
+          4096,
+          2
+        ]
+      ],
+      "speculative_config": {
+        "model": "/tmp/models/eagle3",
+        "num_speculative_tokens": 3,
+        "num_speculative_tokens_per_batch_size": [
+          [
+            1,
+            32,
+            3
+          ],
+          [
+            33,
+            4096,
+            2
+          ]
+        ],
+        "use_local_argmax_reduction": true,
+        "attention_backend": "TRITON_ATTN"
+      },
+      "engine": [
+        "vllm",
+        "serve",
+        "/tmp/models/mixed-blocks-local",
+        "--served-model-name",
+        "qwen3-8b",
+        "--dtype",
+        "half",
+        "--max-model-len",
+        "16384",
+        "--attention-backend",
+        "FLASHINFER",
+        "--gpu-memory-utilization",
+        "0.94",
+        "--tensor-parallel-size",
+        "2",
+        "--port",
+        "8001",
+        "--disable-custom-all-reduce",
+        "--max-num-seqs",
+        "64",
+        "--compilation-config.max_cudagraph_capture_size",
+        "128",
+        "--compilation-config.max_cudagraph_capture_size",
+        "192",
+        "--speculative-config",
+        "{\"model\":\"/tmp/models/eagle3\",\"num_speculative_tokens\":3,\"num_speculative_tokens_per_batch_size\":[[1,32,3],[33,4096,2]],\"use_local_argmax_reduction\":true,\"attention_backend\":\"TRITON_ATTN\"}"
+      ],
+      "router": [
+        "/usr/bin/python3",
+        "/kaggle/input/datasets/tukhtakhunovamir/soup-tools/router.py",
+        "--port",
+        "8000",
+        "--backends",
+        "tp2=http://127.0.0.1:8001",
+        "--policy",
+        "single",
+        "--queue-order",
+        "sjf",
+        "--long-chars",
+        "8000",
+        "--prefix-cache-entries",
+        "4096",
+        "--long-prefills",
+        "8",
+        "--long-mode",
+        "group"
+      ]
+    }
+  }
+}

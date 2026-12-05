@@ -1,0 +1,199 @@
+{
+  "schedule": [
+    [
+      1,
+      4,
+      3
+    ],
+    [
+      5,
+      16,
+      2
+    ],
+    [
+      17,
+      4096,
+      1
+    ]
+  ],
+  "api_graph_cap": 128,
+  "core_graph_cap": 128,
+  "core_graph_capture_sizes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    28,
+    30,
+    32,
+    33,
+    36,
+    38,
+    40,
+    42,
+    44,
+    48,
+    52,
+    54,
+    56,
+    60,
+    64,
+    70,
+    72,
+    76,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120,
+    128
+  ],
+  "core_decode_graph_request_sizes": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    16,
+    18,
+    19,
+    20,
+    22,
+    24,
+    26,
+    27,
+    28,
+    30,
+    32,
+    35,
+    36,
+    38,
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    64
+  ],
+  "engine_model": "/tmp/models/mixed-blocks-local",
+  "api_args": {
+    "model_tag": "/tmp/models/mixed-blocks-local",
+    "port": 8001,
+    "model": "/tmp/models/mixed-blocks-local",
+    "dtype": "half",
+    "max_model_len": 16384,
+    "served_model_name": [
+      "qwen3-8b"
+    ],
+    "attention_backend": "FLASHINFER",
+    "tensor_parallel_size": 2,
+    "disable_custom_all_reduce": true,
+    "gpu_memory_utilization": 0.94,
+    "max_num_seqs": 64,
+    "speculative_config": {
+      "model": "/tmp/models/eagle3",
+      "num_speculative_tokens": 3,
+      "num_speculative_tokens_per_batch_size": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          5,
+          16,
+          2
+        ],
+        [
+          17,
+          4096,
+          1
+        ]
+      ],
+      "use_local_argmax_reduction": true,
+      "attention_backend": "TRITON_ATTN"
+    },
+    "compilation_config": {
+      "mode": null,
+      "debug_dump_path": null,
+      "cache_dir": "",
+      "compile_cache_save_format": "binary",
+      "backend": "inductor",
+      "custom_ops": [],
+      "ir_enable_torch_wrap": null,
+      "splitting_ops": null,
+      "compile_mm_encoder": false,
+      "cudagraph_mm_encoder": false,
+      "encoder_cudagraph_token_budgets": [],
+      "encoder_cudagraph_max_token_budget": 5120,
+      "encoder_cudagraph_max_vision_items_per_batch": 0,
+      "encoder_cudagraph_max_frames_per_batch": null,
+      "cudagraph_decoder_replay": true,
+      "decoder_replay_cudagraph_capture_sizes": [],
+      "decoder_replay_trim_threshold": 768,
+      "compile_sizes": null,
+      "compile_ranges_endpoints": null,
+      "inductor_compile_config": {
+        "enable_auto_functionalized_v2": false,
+        "combo_kernels": true,
+        "benchmark_combo_kernel": true
+      },
+      "inductor_passes": {},
+      "cudagraph_mode": null,
+      "use_breakable_cudagraph": null,
+      "cudagraph_num_of_warmups": 0,
+      "cudagraph_capture_sizes": null,
+      "prefill_cudagraph_capture_token_sizes": null,
+      "max_prefill_cudagraph_capture_tokens": null,
+      "decode_cudagraph_capture_request_sizes": null,
+      "max_decode_cudagraph_capture_requests": null,
+      "max_decode_cudagraph_capture_tokens": null,
+      "cudagraph_copy_inputs": false,
+      "cudagraph_specialize_lora": true,
+      "use_inductor_graph_partition": null,
+      "pass_config": {},
+      "max_cudagraph_capture_size": 128,
+      "dynamic_shapes_config": {
+        "type": "backed",
+        "evaluate_guards": false,
+        "assume_32_bit_indexing": false
+      },
+      "local_cache_dir": null,
+      "fast_moe_cold_start": null,
+      "static_all_moe_layers": []
+    }
+  },
+  "rank_logs": {
+    "0": [
+      "(Worker_TP0 pid=1142) INFO 12-05 00:56:12 [__init__.py:949] Using MarlinLinearKernel for mixed-precision linear",
+      "(Worker_TP0 pid=1142) INFO 12-05 00:56:12 [auto_gptq.py:373] Using MarlinLinearKernel for AutoGPTQLinearMethod",
+      "(Worker_TP0 pid=1142) INFO 12-05 00:56:12 [cuda.py:489] Using AttentionBackendEnum.FLASHINFER backend.",
+      "(Worker_TP0 pid=1142) INFO 12-05 00:56:17 [cuda.py:489] Using AttentionBackendEnum.TRITON_ATTN backend."
+    ],
+    "1": [
+      "(Worker_TP1 pid=1141) INFO 12-05 00:56:12 [auto_gptq.py:373] Using MarlinLinearKernel for AutoGPTQLinearMethod",
+      "(Worker_TP1 pid=1141) INFO 12-05 00:56:12 [cuda.py:489] Using AttentionBackendEnum.FLASHINFER backend.",
+      "(Worker_TP1 pid=1141) INFO 12-05 00:56:16 [cuda.py:489] Using AttentionBackendEnum.TRITON_ATTN backend."
+    ]
+  },
+  "eagle3": true
+}

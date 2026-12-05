@@ -1,0 +1,71 @@
+{
+  "arm": "submit-30b-v2",
+  "model": "30b",
+  "load_seed": 1,
+  "published": 63.896,
+  "public_correct": 235,
+  "requests": 935,
+  "errors": 0,
+  "good_per_min": {
+    "S1": 135.0,
+    "S2": 6.4,
+    "S3": 10.6,
+    "S4": 119.5
+  },
+  "good": {
+    "S1": 540,
+    "S2": 64,
+    "S3": 53,
+    "S4": 239
+  },
+  "token_count_mismatches": 0,
+  "ready_s": 407.3,
+  "gpu_util": {
+    "S1": {
+      "samples": [
+        249,
+        249
+      ],
+      "mean_percent": [
+        100.0,
+        100.0
+      ],
+      "both_at_least_50_percent": true
+    },
+    "S2": {
+      "samples": [
+        74,
+        74
+      ],
+      "mean_percent": [
+        99.5,
+        99.0
+      ],
+      "both_at_least_50_percent": true
+    },
+    "S3": {
+      "samples": [
+        304,
+        304
+      ],
+      "mean_percent": [
+        98.4,
+        98.4
+      ]
+    },
+    "S4": {
+      "samples": [
+        124,
+        124
+      ],
+      "mean_percent": [
+        98.3,
+        98.6
+      ],
+      "both_at_least_50_percent": true
+    }
+  },
+  "runtime_hashes_checked": 12,
+  "ready_from_notebook_start_s": 419.06,
+  "api_checks_passed": 6
+}

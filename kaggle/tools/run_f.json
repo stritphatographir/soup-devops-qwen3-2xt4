@@ -1,0 +1,23 @@
+{
+ "setup": [
+  "pip install -q vllm==0.34.0 aiohttp pyarrow 2>&1 | tail -2",
+  "F=$(python -c 'import vllm,os;print(os.path.dirname(vllm.__file__))')/v1/attention/backends/flashinfer.py; sed -i 's/capability >= DeviceCapability(8, 0)/capability >= DeviceCapability(7, 5)/' $F; grep -c 'DeviceCapability(7, 5)' $F",
+  "mkdir -p /tmp/cudalink && ln -sf $(python -c \"import ctypes,os;ctypes.CDLL('libcuda.so.1');print([os.path.realpath(l.split()[-1]) for l in open('/proc/self/maps') if 'libcuda.so' in l][0])\") /tmp/cudalink/libcuda.so && ls -la /tmp/cudalink",
+  "T=$(dirname $(find /kaggle/input -name fullrun.py | head -1)); mkdir -p /root/.cache && tar xzf $T/fi_cache.tgz -C /root/.cache && ls /root/.cache/flashinfer/0.7.3/75/cached_ops",
+  "python -c \"from huggingface_hub import snapshot_download as s; s('Qwen/Qwen3-30B-A3B-GPTQ-Int4', revision='9b534e4318b7ebc3c961a839f13eb18b1833f441', local_dir='/tmp/models/q30', allow_patterns=['*.json','*.safetensors','*.txt','tokenizer*','*.model','*.jinja'])\""
+ ],
+ "engines": [
+  {
+   "name": "tp2",
+   "port": 8001,
+   "cmd": "vllm serve /tmp/models/q30 --served-model-name qwen3-30b-a3b --dtype half --max-model-len 8192 --attention-backend FLASHINFER --gpu-memory-utilization 0.94 -tp 2",
+   "env": {
+    "LIBRARY_PATH": "/tmp/cudalink"
+   }
+  }
+ ],
+ "router": "--backends tp2=http://127.0.0.1:8001 --policy single --queue-order sjf --long-chars 10000 --long-prefills 8 --long-mode group",
+ "quality": true,
+ "model_name": "qwen3-30b-a3b",
+ "baseline": "baseline_30b.json"
+}

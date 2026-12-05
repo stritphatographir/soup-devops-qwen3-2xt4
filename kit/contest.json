@@ -1,0 +1,33 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "served_model_name": "qwen3-8b",
+  "weights": {"S1": 0.35, "S2": 0.25, "S3": 0.20, "S4": 0.20},
+  "windows_s": {"S1": 240, "S2": 600, "S3": 300, "S4": 120},
+  "slo": {
+    "S1": {"ttft": 5.0, "tpot": 0.200},
+    "S2": {"e2e": 207.0},
+    "S3": {"ttft": 1.0, "tpot": 0.100},
+    "S4": {"ttft": 3.0, "tpot": 0.250}
+  },
+  "s1_clients": 32,
+  "s2_requests": 64,
+  "s4_peak_clients": 64,
+  "stall_s": 30,
+  "floor": 0.1,
+  "quality_margin": 0.03,
+  "pass_score": 20,
+  "data": {
+    "ultrachat": {"repo": "HuggingFaceH4/ultrachat_200k", "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+                  "file": "data/test_sft-00000-of-00001-f7dfac4afe5b93f4.parquet"},
+    "govreport": {"repo": "ccdv/govreport-summarization", "revision": "4e21184e01ae8017e2c036e180fe5e541fef60a0",
+                  "file": "document/test-00000-of-00001.parquet"}
+  },
+  "quality": {
+    "public": {"gsm8k": 100, "cruxeval": 100, "triviaqa": 100},
+    "data": {
+      "gsm8k": {"repo": "openai/gsm8k", "revision": "740312add88f781978c0658806c59bc2815b9866", "file": "main/test-00000-of-00001.parquet"},
+      "cruxeval": {"repo": "cruxeval-org/cruxeval", "revision": "b96af0450242eb4da433032b90998f25588a5d0f", "file": "test.jsonl"},
+      "triviaqa": {"repo": "mandarjoshi/trivia_qa", "revision": "0f7faf33a3908546c6fd5b73a660e0f8ff173c2f", "file": "rc.nocontext/validation-00000-of-00001.parquet"}
+    }
+  }
+}

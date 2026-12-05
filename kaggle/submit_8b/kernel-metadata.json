@@ -1,0 +1,21 @@
+{
+ "id": "tukhtakhunovamir/soup-qwen3-8b-2xt4",
+ "title": "soup-qwen3-8b-2xt4",
+ "code_file": "submission.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [
+  "tukhtakhunovamir/soup-tools",
+  "tukhtakhunovamir/soup-qwen3-8b-mixed",
+  "tukhtakhunovamir/soup-draft-rtn4"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "tukhtakhunovamir/soup-overlay",
+  "tukhtakhunovamir/soup-wheels"
+ ]
+}

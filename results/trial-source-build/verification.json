@@ -1,0 +1,40 @@
+{
+  "local_build": {
+    "python": "3.11.18",
+    "torch": "2.15.0+cpu",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "2.6.0"
+  },
+  "model": "Qwen3-8B",
+  "independent_inputs": [
+    "Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218",
+    "Intel/Qwen3-8B-int4-AutoRound@f2dad8d2c5d7e118b345ef6aa83576c7c555c8a1"
+  ],
+  "matched_reference": "Kaggle dataset tukhtakhunovamir/soup-qwen3-8b-mixed version 1",
+  "matched_shard_file_sha256": {
+    "int8-00.safetensors": "c1677a108a78a453f872017a832f21da2e848125c674653ab43cebc5debc2023",
+    "int8-01.safetensors": "58efe328895c12e6c8e83318b7c97ad552ca5b9431724f84f65709ce24249909",
+    "int8-02.safetensors": "301ce7d8e2a02dd9d8dd69e9688eaf0acd5696e2bc1728612ef5005624a66e21",
+    "int8-03.safetensors": "19b53d3a7a7a7b7f8912701c3d59e2b7f8618e054c884cefd9e69099b72a4c9f",
+    "int8-04.safetensors": "16c3a004b23371ef2cf248a2baf4869d3969dbcf37e792b48008d73036872855"
+  },
+  "payload": {
+    "tensor_count": 903,
+    "tensor_bytes": 6681815040,
+    "sha256": "58eb67279b4c17a2cbbb3119b9966ae3896a2a63805bae888a2d8b7c2f5be4ab",
+    "w4_tensors": 630,
+    "w8_tensors": 126,
+    "other_fp16_tensors": 147
+  },
+  "matched_all_operational_settings": true,
+  "documentation_differences": {
+    "config.json": [
+      "modified",
+      "rtn8_recipe",
+      "w8"
+    ],
+    "README.Soup.md": "documentation"
+  },
+  "clean_kaggle_cpu_build_matched_tensor_manifest": true,
+  "public_recipe": "https://www.kaggle.com/code/yankudashov/soup-qwen3-8b-rtn8-preparation?scriptVersionId=377126954"
+}

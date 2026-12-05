@@ -1,0 +1,11 @@
+{
+  "expected": "HummingLinearKernel",
+  "ranks": {
+    "0": {
+      "HummingLinearKernel": "(Worker_TP0 pid=729) INFO 12-05 02:26:01 [auto_gptq.py:373] Using HummingLinearKernel for AutoGPTQLinearMethod"
+    },
+    "1": {
+      "HummingLinearKernel": "(Worker_TP1 pid=730) INFO 12-05 02:26:01 [auto_gptq.py:373] Using HummingLinearKernel for AutoGPTQLinearMethod"
+    }
+  }
+}

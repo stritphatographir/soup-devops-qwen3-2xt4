@@ -1,0 +1,50 @@
+[
+  {
+    "arm": "baseline",
+    "reqs": 457,
+    "errs": 0,
+    "token_mismatches": 0,
+    "q300": "226/300",
+    "q1k": "784/1000",
+    "pub": "SCORE: +7.2 (pass threshold +20)",
+    "pair": "N/A",
+    "gpu_ok": true,
+    "min_gpu_s124": 99.3
+  },
+  {
+    "arm": "v4-control",
+    "reqs": 1085,
+    "errs": 0,
+    "token_mismatches": 0,
+    "q300": "221/300",
+    "q1k": "779/1000",
+    "pub": "SCORE: +202.4 (pass threshold +20)",
+    "pair": "SCORE: +182.0 (pass threshold +20)",
+    "gpu_ok": true,
+    "min_gpu_s124": 96.5
+  },
+  {
+    "arm": "v4-draft-w4",
+    "reqs": 1089,
+    "errs": 0,
+    "token_mismatches": 0,
+    "q300": "221/300",
+    "q1k": "780/1000",
+    "pub": "SCORE: +204.5 (pass threshold +20)",
+    "pair": "SCORE: +183.9 (pass threshold +20)",
+    "gpu_ok": true,
+    "min_gpu_s124": 97.1
+  },
+  {
+    "arm": "v4-tight-sched",
+    "reqs": 1060,
+    "errs": 0,
+    "token_mismatches": 0,
+    "q300": "221/300",
+    "q1k": "781/1000",
+    "pub": "SCORE: +196.8 (pass threshold +20)",
+    "pair": "SCORE: +176.7 (pass threshold +20)",
+    "gpu_ok": true,
+    "min_gpu_s124": 96.6
+  }
+]

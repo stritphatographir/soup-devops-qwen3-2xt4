@@ -1,0 +1,22 @@
+{
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "by_arm": {
+    "control-w4": [
+      "vllm/torch_compile_cache/681a4961f7"
+    ],
+    "draft-tp1-bt4096": [
+      "vllm/torch_compile_cache/5718a0db0e"
+    ],
+    "sched-k2-s1": [
+      "vllm/torch_compile_cache/8fdd7335c9"
+    ],
+    "draft-all-w4": [
+      "vllm/torch_compile_cache/473258c807",
+      "vllm/torch_compile_cache/torch_aot_compile/067e013b4b6c38e8a2ef36f91c0d77e00e171e5b947dbc1b5418d4e57c57d563",
+      "vllm/torch_compile_cache/torch_aot_compile/ccfaa1a9a57e708b819257e775012912c0d5311374dc049b797a4a28a01db206"
+    ]
+  }
+}

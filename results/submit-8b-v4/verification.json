@@ -1,0 +1,76 @@
+{
+  "arm": "submit-8b-v4",
+  "model": "8b",
+  "load_seed": 1,
+  "published": 195.098,
+  "public_correct": 222,
+  "requests": 1059,
+  "errors": 0,
+  "good_per_min": {
+    "S1": 158.25,
+    "S2": 6.4,
+    "S3": 14.2,
+    "S4": 129.0
+  },
+  "good": {
+    "S1": 633,
+    "S2": 64,
+    "S3": 71,
+    "S4": 258
+  },
+  "token_count_mismatches": 0,
+  "ready_s": 288.3,
+  "gpu_util": {
+    "S1": {
+      "samples": [
+        244,
+        244
+      ],
+      "mean_percent": [
+        98.4,
+        98.4
+      ],
+      "both_at_least_50_percent": true
+    },
+    "S2": {
+      "samples": [
+        119,
+        119
+      ],
+      "mean_percent": [
+        99.5,
+        99.2
+      ],
+      "both_at_least_50_percent": true
+    },
+    "S3": {
+      "samples": [
+        303,
+        303
+      ],
+      "mean_percent": [
+        95.2,
+        95.0
+      ]
+    },
+    "S4": {
+      "samples": [
+        120,
+        120
+      ],
+      "mean_percent": [
+        96.5,
+        96.8
+      ],
+      "both_at_least_50_percent": true
+    }
+  },
+  "api_checks_passed": 6,
+  "runtime_hashes_checked": 12,
+  "ready_from_notebook_start_s": 299.72,
+  "humming_ranks": [
+    "0",
+    "1"
+  ],
+  "aot_cache_hits": 4
+}

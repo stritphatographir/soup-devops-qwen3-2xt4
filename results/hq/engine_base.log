@@ -1,0 +1,51 @@
+W1204 10:50:07.440000 796 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1204 10:50:07.440000 796 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1204 10:50:07.441000 796 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(APIServer pid=796) INFO 12-04 10:50:23 [startup.py:38] 
+(APIServer pid=796) INFO 12-04 10:50:23 [startup.py:38]        █     █     █▄   ▄█
+(APIServer pid=796) INFO 12-04 10:50:23 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.34.0
+(APIServer pid=796) INFO 12-04 10:50:23 [startup.py:38]   █▄█▀ █     █     █     █  model   /tmp/models/Qwen3-8B
+(APIServer pid=796) INFO 12-04 10:50:23 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=796) INFO 12-04 10:50:23 [startup.py:38] 
+(APIServer pid=796) INFO 12-04 10:50:23 [startup.py:96] non-default args: {'model_tag': '/tmp/models/Qwen3-8B', 'model': '/tmp/models/Qwen3-8B', 'dtype': 'half', 'served_model_name': ['qwen3-8b'], 'tensor_parallel_size': 2}
+Traceback (most recent call last):
+  File "/usr/local/bin/vllm", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/cli/main.py", line 117, in main
+    args.dispatch_function(args)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/cli/serve.py", line 156, in cmd
+    uvloop.run(run_server(args))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/uvloop/__init__.py", line 96, in run
+    return __asyncio.run(
+           ~~~~~~~~~~~~~^
+        wrapper(),
+        ^^^^^^^^^^
+    ...<2 lines>...
+        **run_kwargs
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "uvloop/loop.pyx", line 1515, in uvloop.loop.Loop.run_until_complete
+  File "/usr/local/lib/python3.13/dist-packages/uvloop/__init__.py", line 48, in wrapper
+    return await main
+           ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 175, in run_server
+    listen_address, sock = setup_server(args, reuse_port=False)
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/launchers/launcher.py", line 380, in setup_server
+    sock = create_server_socket(sock_addr, reuse_port=reuse_port)
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/launchers/launcher.py", line 354, in create_server_socket
+    sock.bind(addr)
+    ~~~~~~~~~^^^^^^
+OSError: [Errno 98] Address already in use

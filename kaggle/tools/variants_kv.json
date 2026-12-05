@@ -1,0 +1,38 @@
+[
+ {
+  "name": "base",
+  "serve_args": "--preset 8b",
+  "benches": [
+   "--mode conc --clients 32 --plen 300 --out 300 --secs 60",
+   "--mode conc --clients 32 --plen 1200 --sys 400 --out 250 --secs 60",
+   "--mode single --n 2 --plen 300 --out 512"
+  ]
+ },
+ {
+  "name": "kv_e4m3",
+  "serve_args": "--preset 8b --engine-args '--kv-cache-dtype fp8_e4m3'",
+  "benches": [
+   "--mode conc --clients 32 --plen 300 --out 300 --secs 60",
+   "--mode conc --clients 32 --plen 1200 --sys 400 --out 250 --secs 60",
+   "--mode single --n 2 --plen 300 --out 512",
+   "quality"
+  ]
+ },
+ {
+  "name": "kv_e5m2",
+  "serve_args": "--preset 8b --engine-args '--kv-cache-dtype fp8_e5m2'",
+  "benches": [
+   "--mode conc --clients 32 --plen 300 --out 300 --secs 60",
+   "--mode conc --clients 32 --plen 1200 --sys 400 --out 250 --secs 60",
+   "quality"
+  ]
+ },
+ {
+  "name": "len16k",
+  "serve_args": "--preset 8b --engine-args '--max-model-len 16384'",
+  "benches": [
+   "--mode conc --clients 32 --plen 300 --out 300 --secs 60",
+   "--mode conc --clients 32 --plen 1200 --sys 400 --out 250 --secs 60"
+  ]
+ }
+]

@@ -1,0 +1,12 @@
+[{"stream_name":"stdout","time":9.717329878,"data":"GPU 0: Tesla T4 (UUID: GPU-bc21ec9d-b75e-70a3-1980-90d74e833c88)\n"}
+,{"stream_name":"stdout","time":9.717364839,"data":"GPU 1: Tesla T4 (UUID: GPU-fd465dd1-3514-149a-f884-c2d48febe558)\n"}
+,{"stream_name":"stdout","time":9.717370076,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":9.71737369,"data":"HTTP/2 200 \n"}
+,{"stream_name":"stdout","time":9.717377624000001,"data":"\n"}
+,{"stream_name":"stderr","time":11.792387247,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11.792411525,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12.02476128,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12.024810725,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12.824215566,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":13.714159266,"data":"[NbConvertApp] Writing 273304 bytes to __results__.html\n"}
+]

@@ -1,0 +1,425 @@
+[
+  {
+    "arm": "baseline",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 0.0,
+    "public_correct": 226,
+    "requests": 449,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 52.75,
+      "S2": 3.0,
+      "S3": 2.0,
+      "S4": 55.5
+    },
+    "good": {
+      "S1": 211,
+      "S2": 30,
+      "S3": 10,
+      "S4": 111
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 374.36888913800004,
+    "practice": {
+      "113": {
+        "correct": 759
+      },
+      "83": {
+        "correct": 763
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          259,
+          259
+        ],
+        "mean_percent": [
+          99.9,
+          100
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          292,
+          292
+        ],
+        "mean_percent": [
+          100,
+          100
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          323,
+          323
+        ],
+        "mean_percent": [
+          99.9,
+          100.0
+        ]
+      },
+      "S4": {
+        "samples": [
+          139,
+          139
+        ],
+        "mean_percent": [
+          98.6,
+          98.6
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "head-mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 163.358,
+    "public_correct": 223,
+    "requests": 933,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 133.5,
+      "S2": 6.4,
+      "S3": 11.4,
+      "S4": 122.5
+    },
+    "good": {
+      "S1": 534,
+      "S2": 64,
+      "S3": 57,
+      "S4": 245
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 309.3,
+    "paired_public_set": 177.555,
+    "practice": {
+      "113": {
+        "correct": 756,
+        "baseline_correct": 759,
+        "previously_wrong_now_correct": 39,
+        "previously_correct_now_wrong": 42,
+        "delta_pp": -0.3,
+        "paired_standard_error_pp": 0.9,
+        "paired_score": 177.555
+      },
+      "83": {
+        "correct": 750,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 30,
+        "previously_correct_now_wrong": 43,
+        "delta_pp": -1.3,
+        "paired_standard_error_pp": 0.854,
+        "paired_score": 177.555
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          248,
+          248
+        ],
+        "mean_percent": [
+          98.5,
+          98.4
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          127,
+          127
+        ],
+        "mean_percent": [
+          99.4,
+          99.6
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          299,
+          299
+        ],
+        "mean_percent": [
+          95.8,
+          95.9
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.5,
+          97.7
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "head-mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged+custom-collective",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 163.888,
+    "public_correct": 222,
+    "requests": 928,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 132.25,
+      "S2": 6.4,
+      "S3": 12.0,
+      "S4": 119.5
+    },
+    "good": {
+      "S1": 529,
+      "S2": 64,
+      "S3": 60,
+      "S4": 239
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 93.0,
+    "paired_public_set": 178.113,
+    "practice": {
+      "113": {
+        "correct": 761,
+        "baseline_correct": 759,
+        "previously_wrong_now_correct": 38,
+        "previously_correct_now_wrong": 36,
+        "delta_pp": 0.2,
+        "paired_standard_error_pp": 0.861,
+        "paired_score": 178.113
+      },
+      "83": {
+        "correct": 752,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 30,
+        "previously_correct_now_wrong": 41,
+        "delta_pp": -1.1,
+        "paired_standard_error_pp": 0.842,
+        "paired_score": 178.113
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          248,
+          248
+        ],
+        "mean_percent": [
+          98.9,
+          98.8
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          126,
+          126
+        ],
+        "mean_percent": [
+          99.5,
+          99.5
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          96.2,
+          96.0
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.3,
+          97.2
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "mixed-blocks+draft-two-at-32+local-argmax+staged",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 170.135,
+    "public_correct": 221,
+    "requests": 968,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 140.5,
+      "S2": 6.4,
+      "S3": 11.6,
+      "S4": 125.0
+    },
+    "good": {
+      "S1": 562,
+      "S2": 64,
+      "S3": 58,
+      "S4": 250
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 339.3,
+    "paired_public_set": 184.697,
+    "practice": {
+      "83": {
+        "correct": 757,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 34,
+        "previously_correct_now_wrong": 40,
+        "delta_pp": -0.6,
+        "paired_standard_error_pp": 0.86,
+        "paired_score": 184.697
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          246,
+          246
+        ],
+        "mean_percent": [
+          98.2,
+          98.3
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          128,
+          128
+        ],
+        "mean_percent": [
+          98.9,
+          99.3
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          299,
+          299
+        ],
+        "mean_percent": [
+          95.4,
+          95.3
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.4,
+          97.6
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "mixed-blocks+sharegpt+draft-two-at-32+local-argmax+staged",
+    "model": "8b",
+    "load_seed": 83,
+    "published": 160.132,
+    "public_correct": 221,
+    "requests": 932,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 134.5,
+      "S2": 6.4,
+      "S3": 10.8,
+      "S4": 120.0
+    },
+    "good": {
+      "S1": 538,
+      "S2": 64,
+      "S3": 54,
+      "S4": 240
+    },
+    "token_count_mismatches": 0,
+    "ready_s": 240.0,
+    "paired_public_set": 174.155,
+    "practice": {
+      "113": {
+        "correct": 761,
+        "baseline_correct": 759,
+        "previously_wrong_now_correct": 38,
+        "previously_correct_now_wrong": 36,
+        "delta_pp": 0.2,
+        "paired_standard_error_pp": 0.861,
+        "paired_score": 174.155
+      },
+      "83": {
+        "correct": 756,
+        "baseline_correct": 763,
+        "previously_wrong_now_correct": 34,
+        "previously_correct_now_wrong": 41,
+        "delta_pp": -0.7,
+        "paired_standard_error_pp": 0.866,
+        "paired_score": 174.155
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          247,
+          247
+        ],
+        "mean_percent": [
+          98.5,
+          98.4
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          129,
+          129
+        ],
+        "mean_percent": [
+          98.5,
+          98.3
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          95.2,
+          95.2
+        ]
+      },
+      "S4": {
+        "samples": [
+          120,
+          120
+        ],
+        "mean_percent": [
+          97.0,
+          97.1
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  }
+]

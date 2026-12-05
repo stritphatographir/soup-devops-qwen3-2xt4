@@ -1,0 +1,5 @@
+{"step": "install", "rc": 0}
+{"step": "base_ready"}
+{"tag": "base", "seed": 1, "res": ["{\"quality_acc\": 0.751, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.9425, \"cruxeval\": 0.6566666666666666, \"triviaqa\": 0.59}}"], "err": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+{"tag": "base", "seed": 2, "res": ["{\"quality_acc\": 0.759, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.95, \"cruxeval\": 0.7133333333333334, \"triviaqa\": 0.55}}"], "err": ""}
+{"step": "done"}

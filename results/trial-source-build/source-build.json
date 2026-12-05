@@ -1,0 +1,23 @@
+{
+  "body": {
+    "tensor_count": 903,
+    "tensor_bytes": 6681815040,
+    "sha256": "58eb67279b4c17a2cbbb3119b9966ae3896a2a63805bae888a2d8b7c2f5be4ab"
+  },
+  "versions": {
+    "torch": "2.11.0+cpu",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0"
+  },
+  "sources": [
+    "Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218",
+    "Intel/Qwen3-8B-int4-AutoRound@f2dad8d2c5d7e118b345ef6aa83576c7c555c8a1"
+  ],
+  "preparation_script_sha256": "7d4d02f50d7c049ee9e1e7e8a7455f19dbcb5d23a19c893d2b620fba901af60e",
+  "w8_output_head_shard": {
+    "tensor_count": 3,
+    "tensor_bytes": 636915712,
+    "sha256": "1fc8a8098c822459d491cebdaa7b5f9eb5cdc1fe2edfb2109904ab8ab33031f6"
+  },
+  "head_script_sha256": "e12d8958a3877b7a257d8b098ddb1c3dd6724743c35a57546eaef057358259c0"
+}

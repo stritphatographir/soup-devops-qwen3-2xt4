@@ -1,0 +1,45 @@
+{
+  "S1": {
+    "samples": [
+      244,
+      244
+    ],
+    "mean_percent": [
+      98.4,
+      98.4
+    ],
+    "both_at_least_50_percent": true
+  },
+  "S2": {
+    "samples": [
+      119,
+      119
+    ],
+    "mean_percent": [
+      99.5,
+      99.2
+    ],
+    "both_at_least_50_percent": true
+  },
+  "S3": {
+    "samples": [
+      303,
+      303
+    ],
+    "mean_percent": [
+      95.2,
+      95.0
+    ]
+  },
+  "S4": {
+    "samples": [
+      120,
+      120
+    ],
+    "mean_percent": [
+      96.5,
+      96.8
+    ],
+    "both_at_least_50_percent": true
+  }
+}

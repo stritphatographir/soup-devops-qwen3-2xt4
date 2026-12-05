@@ -1,0 +1,10 @@
+{
+  "tools_mount": "/kaggle/input/soup-tools",
+  "weights_mount": "/kaggle/input/datasets/tukhtakhunovamir/soup-qwen3-8b-mixed",
+  "matched": {
+    "tools_v33_serve": "ec60240b004d60c71b48a6a8150758028193aeb87e0676bf7037822a9786c48f",
+    "mixed_v1_config": "fcbf8f3d8d77335c022de3a5bde06e25a7bdbddd42336a575abbe81a2912a6a6"
+  },
+  "overlay_bytes": 12205393920,
+  "vllm_wheel_bytes": 239039932
+}

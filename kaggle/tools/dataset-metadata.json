@@ -1,0 +1,11 @@
+{
+  "title": "soup-tools",
+  "id": "tukhtakhunovamir/soup-tools",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "subtitle": "Launch and measure Qwen3 inference on two NVIDIA T4 GPUs",
+  "description": "The Soup DevOps main and bonus notebooks use this dataset to start Qwen3-8B and Qwen3-30B-A3B. Download the dataset and open `evidence/README.md` for the launch commands, weight sources, experiment results and licences. The evidence folder contains the files linked from the README. The original contest kit supplies the quality check, load generator and scorer. [8B notebook](https://www.kaggle.com/code/tukhtakhunovamir/soup-qwen3-8b-2xt4) · [30B notebook](https://www.kaggle.com/code/tukhtakhunovamir/soup-qwen3-30b-a3b-2xt4) · [Contest kit](https://www.kaggle.com/datasets/gefghfhrgbnrtbrtbrt/devops-contest-inference-2xt4)"
+}

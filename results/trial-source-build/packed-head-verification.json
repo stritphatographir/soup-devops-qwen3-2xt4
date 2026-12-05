@@ -1,0 +1,18 @@
+{
+  "model": "Qwen3-8B mixed blocks with W8 output head",
+  "matched_all_five_exported_files": {
+    "int8-00.safetensors": "c1677a108a78a453f872017a832f21da2e848125c674653ab43cebc5debc2023",
+    "int8-01.safetensors": "58efe328895c12e6c8e83318b7c97ad552ca5b9431724f84f65709ce24249909",
+    "int8-02.safetensors": "301ce7d8e2a02dd9d8dd69e9688eaf0acd5696e2bc1728612ef5005624a66e21",
+    "int8-03.safetensors": "19b53d3a7a7a7b7f8912701c3d59e2b7f8618e054c884cefd9e69099b72a4c9f",
+    "int8-04.safetensors": "fdbd3d6c76da4279e4c93180505b72ef8e3a26509354878d34874e7aabe4778a"
+  },
+  "matched_runtime_config": true,
+  "tensor_count": 905,
+  "total_tensor_bytes": 6074071040,
+  "old_head_bytes": 1244659712,
+  "new_head_bytes": 636915712,
+  "relative_rmse": 0.006414739486280628,
+  "independent_kaggle_head_manifest_sha256": "1fc8a8098c822459d491cebdaa7b5f9eb5cdc1fe2edfb2109904ab8ab33031f6",
+  "independent_local_head_file_sha256": "fdbd3d6c76da4279e4c93180505b72ef8e3a26509354878d34874e7aabe4778a"
+}

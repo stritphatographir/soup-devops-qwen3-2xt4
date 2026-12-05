@@ -1,0 +1,32 @@
+[{"stream_name":"stdout","time":266.274344249,"data":"LOG {\"step\": \"sh\", \"cmd\": \"pip install -q vllm==0.34.0 2\u003e\u00261 | tail -2\", \"rc\": 0, \"secs\": 265.5, \"out\": \"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\\ngoogle-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\\n\", \"err\": \"\"}\n"}
+,{"stream_name":"stdout","time":312.581531695,"data":"LOG {\"step\": \"sh\", \"cmd\": \"python -c \\\"from huggingface_hub import snapshot_download as s; s('JunHowie/Qwen3-8B-GPTQ-Int8', revision='e131f54dea2ba1f99bbee218f75548ed00646cb9', local_dir='/tmp/models/int8', allow_patterns=['*.js\", \"rc\": 0, \"secs\": 46.3, \"out\": \"\", \"err\": \"\\nFetching 14 files:   0%|          | 0/14 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\\n\\nFetching 14 files:   7%|\\u258b         | 1/14 [00:00\u003c00:02,  5.92it/s]\\nFetching 14 files:  43%|\\u2588\\u2588\\u2588\\u2588\\u258e     | 6/14 [00:00\u003c00:00, 23.28it/s]\\nFetching 14 files:  71%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258f  | 10/14 [00:00\u003c00:00, 24.23it/s]\\nFetching 14 files:  79%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258a  | 11/14 [00:20\u003c00:00, 24.23it/s]\\nFetching 14 files:  86%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258c | 12/14 [00:24\u003c00:06,  3.18s/it]\\nFetching 14 files:  93%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258e| 13/14 [00:45\u003c00:05,  5.98s/it]\\nFetching 14 files: 100%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588| 14/14 [00:45\u003c00:00,  3.23s/it]\\n\"}\n"}
+,{"stream_name":"stderr","time":2712.682542274,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2712.684270091,"data":"  File \"/kaggle/src/script.py\", line 96, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2712.684293239,"data":"    main()\n"}
+,{"stream_name":"stderr","time":2712.684298825,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":2712.68430327,"data":"  File \"/kaggle/src/script.py\", line 86, in main\n"}
+,{"stream_name":"stderr","time":2712.684308197,"data":"    sh(f\"python {W}/gemm.py\", env=env0)\n"}
+,{"stream_name":"stderr","time":2712.68431285,"data":"    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2712.68431741,"data":"  File \"/kaggle/src/script.py\", line 15, in sh\n"}
+,{"stream_name":"stderr","time":2712.684322275,"data":"    p = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=timeout, env=env)\n"}
+,{"stream_name":"stderr","time":2712.684327114,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 557, in run\n"}
+,{"stream_name":"stderr","time":2712.684332006,"data":"    stdout, stderr = process.communicate(input, timeout=timeout)\n"}
+,{"stream_name":"stderr","time":2712.684337219,"data":"                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2712.684342164,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 1223, in communicate\n"}
+,{"stream_name":"stderr","time":2712.684347763,"data":"    stdout, stderr = self._communicate(input, endtime, timeout)\n"}
+,{"stream_name":"stderr","time":2712.684353032,"data":"                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2712.684357937,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 2156, in _communicate\n"}
+,{"stream_name":"stderr","time":2712.684362946,"data":"    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":2712.684368096,"data":"    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2712.684387521,"data":"  File \"/usr/lib/python3.13/subprocess.py\", line 1270, in _check_timeout\n"}
+,{"stream_name":"stderr","time":2712.684391747,"data":"    raise TimeoutExpired(\n"}
+,{"stream_name":"stderr","time":2712.684395381,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2712.684436961,"data":"            stderr=b''.join(stderr_seq) if stderr_seq else None)\n"}
+,{"stream_name":"stderr","time":2712.684441867,"data":"subprocess.TimeoutExpired: Command 'python /kaggle/working/gemm.py' timed out after 2400 seconds\n"}
+,{"stream_name":"stderr","time":2715.035876908,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2715.03590678,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2715.246604921,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2715.246653396,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2716.257102916,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2717.225720696,"data":"[NbConvertApp] Writing 286394 bytes to __results__.html\n"}
+]

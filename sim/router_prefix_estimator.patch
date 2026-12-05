@@ -1,0 +1,167 @@
+--- a/router/router.py
++++ b/router/router.py
+@@ -9,7 +9,7 @@
+ import math
+ import os
+ import time
+-from collections import deque
++from collections import OrderedDict, deque
+ from dataclasses import dataclass, field
+ from urllib.parse import urlsplit
+ 
+@@ -30,6 +30,7 @@
+     flag("policy", "least", choices=("least", "prefix", "single", "adaptive"))
+     flag("queue-order", "sjf", choices=("sjf", "fifo"))
+     flag("long-chars", 8000, type=int)
++    flag("prefix-cache-entries", 0, type=int)
+     flag("long-prefills", 2, type=int)
+     flag("long-mode", "first", choices=("first", "done", "group"))
+     flag("max-inflight", 1024, type=int)
+@@ -42,7 +43,7 @@
+     args = p.parse_args(argv)
+     if args.policy not in ("least", "prefix", "single", "adaptive") or args.queue_order not in ("sjf", "fifo"):
+         p.error("invalid policy or queue order")
+-    if min(args.long_chars, args.long_prefills, args.max_inflight, args.adaptive_threshold) < 0:
++    if min(args.long_chars, args.prefix_cache_entries, args.long_prefills, args.max_inflight, args.adaptive_threshold) < 0:
+         p.error("thresholds and concurrency limits must be non-negative")
+     if min(args.queue_max, args.prefix_skew) < -1 or not 0 <= args.port <= 65535:
+         p.error("invalid queue limit, prefix skew or port")
+@@ -86,15 +87,68 @@
+     return 0
+ 
+ 
++class PrefixEstimator:
++    """Hint about prompt work at one engine. Store only completed prompt prefixes."""
++
++    MAX_MESSAGES = 64
++    # Unknown prompt-shaping extensions use the original full-size estimate.
++    # Sampling and transport fields have no bearing on a prefix match.
++    SCOPE = ("model", "chat_template_kwargs", "chat_template", "cache_salt",
++             "tools", "tool_choice", "documents", "add_generation_prompt",
++             "continue_final_message", "add_special_tokens", "lora_request")
++    ALLOWED = set(SCOPE) | {
++        "messages", "max_tokens", "max_completion_tokens", "temperature", "top_p",
++        "top_k", "min_p", "seed", "stop", "ignore_eos", "stream", "stream_options",
++        "presence_penalty", "frequency_penalty", "repetition_penalty", "n", "priority",
++    }
++
++    def __init__(self, capacity):
++        self.capacity = capacity
++        self.seen = OrderedDict()
++
++    def estimate(self, body, total):
++        if body.keys() - self.ALLOWED:
++            return total, ()
++        # Frame each JSON value with a newline. JSON escapes embedded newlines.
++        def encoded(value):
++            return json.dumps(value, sort_keys=True, ensure_ascii=True,
++                              separators=(",", ":")).encode("ascii")
++
++        context = {k: body[k] for k in self.SCOPE if k in body}
++        digest = hashlib.blake2b(encoded(context), digest_size=16)
++        keys = []
++        counted = cached = 0
++        for msg in body["messages"][:self.MAX_MESSAGES]:
++            if not isinstance(msg, dict):
++                break
++            digest.update(b"\n")
++            digest.update(encoded(msg))
++            counted += content_length(msg.get("content"))
++            key = digest.digest()
++            keys.append(key)
++            if key in self.seen:
++                cached = counted
++                self.seen.move_to_end(key)
++        return total - cached, tuple(keys)
++
++    def remember(self, keys):
++        for key in keys:
++            self.seen[key] = None
++            self.seen.move_to_end(key)
++            if len(self.seen) > self.capacity:
++                self.seen.popitem(last=False)
++
++
+ @dataclass
+ class Job:
+     tokens: int
+     output: int
+     long: bool
+     preferred: str | None
++    prefixes: tuple = ()
+ 
+ 
+-def describe(body, cfg):
++def describe(body, cfg, estimator=None):
+     messages = body.get("messages")
+     system = user = None
+     if isinstance(messages, list):
+@@ -123,8 +177,12 @@
+         preferred = max(cfg.backends, key=rank)
+     output = body.get("max_tokens", body.get("max_completion_tokens", 16))
+     output = max(1, output) if type(output) is int else 16
++    fresh, prefixes = chars, ()
++    if estimator is not None and isinstance(messages, list):
++        fresh, prefixes = estimator.estimate(body, chars)
+     return Job(math.ceil(chars / 3.5), output,
+-               bool(cfg.long_chars and cfg.long_prefills and chars >= cfg.long_chars), preferred)
++               bool(cfg.long_chars and cfg.long_prefills and fresh >= cfg.long_chars),
++               preferred, prefixes)
+ 
+ 
+ @dataclass
+@@ -145,6 +203,8 @@
+     remaining: int
+     output: int
+ 
++    completed: bool = False
++
+     def decoded(self, events):
+         # SSE records approximate output tokens. Keep a unit of work until EOF.
+         remaining = max(1, min(self.output, self.remaining) - events)
+@@ -166,6 +226,9 @@
+ 
+     def __init__(self, cfg):
+         self.cfg = cfg
++        self.estimator = (PrefixEstimator(cfg.prefix_cache_entries)
++                          if cfg.prefix_cache_entries and cfg.long_chars and cfg.long_prefills
++                          and len(cfg.backends) == 1 else None)
+         self.backends = {name: Backend(name, url) for name, url in cfg.backends.items()}
+         self.queue = []
+         self.sequence = itertools.count()
+@@ -335,6 +398,8 @@
+             copied = headers(upstream.headers, {"content-encoding", "content-length"})
+             if upstream.content_type != "text/event-stream":
+                 body = await upstream.read()
++                if lease:
++                    lease.completed = upstream.status == 200
+                 return web.Response(status=upstream.status, headers=copied, body=body)
+ 
+             downstream = web.StreamResponse(status=upstream.status, headers=copied)
+@@ -360,6 +425,8 @@
+                 committed = True
+                 await downstream.prepare(request)
+             await downstream.write_eof()
++            if lease:
++                lease.completed = upstream.status == 200
+             return downstream
+     except (aiohttp.ClientError, OSError, asyncio.TimeoutError) as exc:
+         if committed:
+@@ -379,7 +446,7 @@
+         if not isinstance(obj, dict):
+             raise ValueError()
+         scheduler = request.app[SCHED]
+-        job = describe(obj, scheduler.cfg)
++        job = describe(obj, scheduler.cfg, scheduler.estimator)
+     except (ValueError, RecursionError):
+         raise web.HTTPBadRequest(text="expected a JSON object")
+     del obj
+@@ -388,6 +455,8 @@
+         lease = await scheduler.acquire(job, exclude)
+         try:
+             response = await relay(request, lease.backend, raw, lease)
++            if scheduler.estimator is not None and lease.completed:
++                scheduler.estimator.remember(job.prefixes)
+             scheduler.latencies.append(time.monotonic() - started)
+             return response
+         except UpstreamFailure as exc:

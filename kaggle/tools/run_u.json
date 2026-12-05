@@ -1,0 +1,12 @@
+{
+ "setup": [],
+ "engines": [
+  {
+   "name": "serve",
+   "port": 8000,
+   "cmd": "python $(dirname $(find /kaggle/input -name serve.py | head -1))/serve.py --preset 8b"
+  }
+ ],
+ "router": null,
+ "quality": false
+}

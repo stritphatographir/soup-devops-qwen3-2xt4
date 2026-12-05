@@ -1,0 +1,10 @@
+[
+  {
+    "rank": 1,
+    "message": "[backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/67b96f94927ca21b72a51231ae5f0e2e916b18ef78b41b0b7c8448a86c38f7f4/rank_1_0/model"
+  },
+  {
+    "rank": 0,
+    "message": "[backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/67b96f94927ca21b72a51231ae5f0e2e916b18ef78b41b0b7c8448a86c38f7f4/rank_0_0/model"
+  }
+]

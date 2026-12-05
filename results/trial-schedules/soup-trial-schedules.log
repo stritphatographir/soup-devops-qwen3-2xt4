@@ -1,0 +1,93 @@
+[{"stream_name":"stdout","time":1.466030537,"data":"\t\u001b[4mGPU0\tGPU1\tCPU Affinity\tNUMA Affinity\tGPU NUMA ID\u001b[0m\n"}
+,{"stream_name":"stdout","time":1.466074713,"data":"GPU0\t X \tPHB\t0-3\t0\t\tN/A\n"}
+,{"stream_name":"stdout","time":1.466093697,"data":"GPU1\tPHB\t X \t0-3\t0\t\tN/A\n"}
+,{"stream_name":"stdout","time":1.4660979809999999,"data":"\n"}
+,{"stream_name":"stdout","time":1.4661013569999999,"data":"Legend:\n"}
+,{"stream_name":"stdout","time":1.466105052,"data":"\n"}
+,{"stream_name":"stdout","time":1.466108433,"data":"  X    = Self\n"}
+,{"stream_name":"stdout","time":1.466118667,"data":"  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)\n"}
+,{"stream_name":"stdout","time":1.466122992,"data":"  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node\n"}
+,{"stream_name":"stdout","time":1.466126904,"data":"  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)\n"}
+,{"stream_name":"stdout","time":1.466131119,"data":"  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)\n"}
+,{"stream_name":"stdout","time":1.466135307,"data":"  PIX  = Connection traversing at most a single PCIe bridge\n"}
+,{"stream_name":"stdout","time":1.466139204,"data":"  NV#  = Connection traversing a bonded set of # NVLinks\n"}
+,{"stream_name":"stdout","time":1.466143,"data":"\n"}
+,{"stream_name":"stdout","time":2.223623241,"data":"Starting stock FP16 first\n"}
+,{"stream_name":"stdout","time":384.197264329,"data":"baseline ready in 382.0 s\n"}
+,{"stream_name":"stdout","time":384.210572059,"data":"baseline: 300 public quality items\n"}
+,{"stream_name":"stdout","time":500.375883154,"data":"baseline: 1000 hidden quality items\n"}
+,{"stream_name":"stdout","time":896.266956612,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":923.76961247,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":923.812309869,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":1225.855409962,"data":"   S3: 14 requests, {'ok': 14}, took 302 s\n"}
+,{"stream_name":"stdout","time":1230.858256025,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":1495.777108289,"data":"   S1: 256 requests, {'ok': 256}, took 265 s\n"}
+,{"stream_name":"stdout","time":1500.791560587,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":1785.517178443,"data":"   S2: 64 requests, {'ok': 64}, took 285 s\n"}
+,{"stream_name":"stdout","time":1790.534289745,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":1922.628558745,"data":"   S4: 133 requests, {'ok': 133}, took 132 s\n"}
+,{"stream_name":"stdout","time":1927.653366491,"data":"saved /kaggle/working/baseline/run.json; now: python score.py --run /kaggle/working/baseline/run.json\n"}
+,{"stream_name":"stdout","time":1931.977823112,"data":"baseline / score.txt: SCORE: +4.8 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":1933.491945825,"data":"release: schedule [[1, 4, 3], [5, 32, 2], [33, 4096, 1]]; graph cap 128\n"}
+,{"stream_name":"stdout","time":2123.580972956,"data":"release ready in 190.1 s\n"}
+,{"stream_name":"stdout","time":2123.589929629,"data":"release: 300 public quality items\n"}
+,{"stream_name":"stdout","time":2185.151372051,"data":"release: 1000 hidden quality items\n"}
+,{"stream_name":"stdout","time":2429.133929982,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":2429.176297849,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":2732.820275657,"data":"   S3: 59 requests, {'ok': 59}, took 304 s\n"}
+,{"stream_name":"stdout","time":2737.828181546,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":2984.672100129,"data":"   S1: 627 requests, {'ok': 627}, took 247 s\n"}
+,{"stream_name":"stdout","time":2989.696848325,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":3111.198259098,"data":"   S2: 64 requests, {'ok': 64}, took 122 s\n"}
+,{"stream_name":"stdout","time":3116.237305449,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":3236.432597881,"data":"   S4: 263 requests, {'ok': 263}, took 120 s\n"}
+,{"stream_name":"stdout","time":3241.482348896,"data":"saved /kaggle/working/release/run.json; now: python score.py --run /kaggle/working/release/run.json\n"}
+,{"stream_name":"stdout","time":3243.257961688,"data":"release / score.txt: SCORE: +178.4 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":3243.422581909,"data":"release / paired-public-score.txt: SCORE: +165.7 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":3243.587324739,"data":"release / paired-score.txt: SCORE: +165.7 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":3244.975160701,"data":"short: schedule [[1, 4, 3], [5, 16, 2], [17, 4096, 1]]; graph cap 128\n"}
+,{"stream_name":"stdout","time":3469.474530464,"data":"short ready in 224.5 s\n"}
+,{"stream_name":"stdout","time":3469.480623262,"data":"short: 300 public quality items\n"}
+,{"stream_name":"stdout","time":3527.371266127,"data":"short: 1000 hidden quality items\n"}
+,{"stream_name":"stdout","time":3745.708376739,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":3745.749349585,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":4051.023311611,"data":"   S3: 59 requests, {'ok': 59}, took 305 s\n"}
+,{"stream_name":"stdout","time":4056.031542229,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":4302.919935528,"data":"   S1: 660 requests, {'ok': 660}, took 247 s\n"}
+,{"stream_name":"stdout","time":4307.938583968,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":4429.498230085,"data":"   S2: 64 requests, {'ok': 64}, took 122 s\n"}
+,{"stream_name":"stdout","time":4434.540566689,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":4556.999527331,"data":"   S4: 266 requests, {'ok': 266}, took 122 s\n"}
+,{"stream_name":"stdout","time":4562.053126429,"data":"saved /kaggle/working/short/run.json; now: python score.py --run /kaggle/working/short/run.json\n"}
+,{"stream_name":"stdout","time":4563.515201318,"data":"short / score.txt: SCORE: +184.1 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":4563.679793346,"data":"short / paired-public-score.txt: SCORE: +171.2 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":4563.844331238,"data":"short / vs-release-public-score.txt: SCORE: +2.1 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":4564.008740264,"data":"short / paired-score.txt: SCORE: +171.2 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":4564.17312351,"data":"short / vs-release-score.txt: SCORE: +2.1 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":4565.747402895,"data":"wide: schedule [[1, 32, 3], [33, 4096, 2]]; graph cap 192\n"}
+,{"stream_name":"stdout","time":4788.366944673,"data":"wide ready in 222.6 s\n"}
+,{"stream_name":"stdout","time":4788.373707623,"data":"wide: 300 public quality items\n"}
+,{"stream_name":"stdout","time":4854.99037177,"data":"wide: 1000 hidden quality items\n"}
+,{"stream_name":"stdout","time":5104.213478234,"data":"data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":5104.256172032,"data":"== S3: window 300 s\n"}
+,{"stream_name":"stdout","time":5405.565693574,"data":"   S3: 58 requests, {'ok': 58}, took 301 s\n"}
+,{"stream_name":"stdout","time":5410.569496492,"data":"== S1: window 240 s\n"}
+,{"stream_name":"stdout","time":5657.95711765,"data":"   S1: 619 requests, {'ok': 619}, took 247 s\n"}
+,{"stream_name":"stdout","time":5662.993549295,"data":"== S2: window 600 s\n"}
+,{"stream_name":"stdout","time":5785.84222285,"data":"   S2: 64 requests, {'ok': 64}, took 123 s\n"}
+,{"stream_name":"stdout","time":5790.877844484,"data":"== S4: window 120 s\n"}
+,{"stream_name":"stdout","time":5913.28058164,"data":"   S4: 257 requests, {'ok': 257}, took 122 s\n"}
+,{"stream_name":"stdout","time":5918.331555076,"data":"saved /kaggle/working/wide/run.json; now: python score.py --run /kaggle/working/wide/run.json\n"}
+,{"stream_name":"stdout","time":5920.08147627,"data":"wide / score.txt: SCORE: +174.0 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":5920.246123266,"data":"wide / paired-public-score.txt: SCORE: +161.5 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":5920.410457927,"data":"wide / vs-release-public-score.txt: SCORE: +0.0 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":5920.575048561,"data":"wide / paired-score.txt: SCORE: +161.5 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":5920.739511161,"data":"wide / vs-release-score.txt: SCORE: +0.0 (pass threshold +20)\n"}
+,{"stream_name":"stdout","time":5942.567950145,"data":"Saved compile caches for 3 arms, 112272565 bytes\n"}
+,{"stream_name":"stderr","time":5944.62403605,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5944.624070777,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5944.805428747,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5944.805456337,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5945.728871468,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5946.756786321,"data":"[NbConvertApp] Writing 394435 bytes to __results__.html\n"}
+]

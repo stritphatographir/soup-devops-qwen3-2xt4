@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Private research notes & radar (never publish)
+notes/competitors*.md
+bench/competitor_radar.py
+
+# Large binary caches & archives (hosted in Kaggle datasets)
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+*.safetensors
+*.bin
+*.whl
+
+# Local scratch notebooks
+local-notebook-review-test.ipynb
+.DS_Store

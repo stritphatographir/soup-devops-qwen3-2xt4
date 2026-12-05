@@ -1,0 +1,11 @@
+{
+  "expected": "MarlinLinearKernel",
+  "ranks": {
+    "0": {
+      "MarlinLinearKernel": "(Worker_TP0 pid=1522) INFO 12-05 00:50:17 [auto_gptq.py:373] Using MarlinLinearKernel for AutoGPTQLinearMethod"
+    },
+    "1": {
+      "MarlinLinearKernel": "(Worker_TP1 pid=1523) INFO 12-05 00:50:17 [auto_gptq.py:373] Using MarlinLinearKernel for AutoGPTQLinearMethod"
+    }
+  }
+}

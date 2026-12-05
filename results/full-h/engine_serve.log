@@ -1,0 +1,21 @@
++ pip install -q --no-index --find-links /kaggle/input/notebooks/tukhtakhunovamir/soup-wheels/wheels vllm==0.34.0 aiohttp pyarrow
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 14 files:   7%|▋         | 1/14 [00:00<00:02,  4.82it/s]Fetching 14 files:  64%|██████▍   | 9/14 [00:00<00:00, 34.80it/s]Fetching 14 files:  86%|████████▌ | 12/14 [00:20<00:00, 34.80it/s]Fetching 14 files:  93%|█████████▎| 13/14 [00:28<00:02,  2.84s/it]Fetching 14 files: 100%|██████████| 14/14 [00:28<00:00,  2.06s/it]
+[serve +   29.9s] weights_done
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ydata-profiling 4.18.4 requires numba<0.63,>=0.60, but you have numba 0.65.0 which is incompatible.
+litellm 1.109.1 requires huggingface-hub<2.0,>=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.
+numba-cuda 0.28.2 requires cuda-core<1.0.0,>=0.5.1, but you have cuda-core 1.2.2 which is incompatible.
+datasets 4.8.5 requires huggingface-hub<2.0,>=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.
+cuml-cu13 26.6.0 requires numba<0.65.0,>=0.60.0, but you have numba 0.65.0 which is incompatible.
+cudf-cu13 26.6.0 requires numba<0.65.0,>=0.60.0, but you have numba 0.65.0 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+google-adk 2.7.1 requires opentelemetry-api<=1.42.1,>=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.
+google-adk 2.7.1 requires opentelemetry-sdk<=1.42.1,>=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.
+[serve +  216.5s] pip_offline_done
+[serve +  216.5s] flashinfer_gate_patched
+[serve +  216.5s] libcuda_linked
++ tar xzf /kaggle/input/datasets/tukhtakhunovamir/soup-tools/caches_8b.tgz -C /root/.cache
+[serve +  218.0s] cache_restored
+[serve +  570.2s] engine_ready
+[serve +  570.2s] ready

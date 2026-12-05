@@ -1,0 +1,13 @@
+{
+  "shared": [
+    "flashinfer",
+    "vllm/modelinfos"
+  ],
+  "by_arm": {
+    "release-draft-w8": [
+      "vllm/torch_compile_cache/6227a10a8e",
+      "vllm/torch_compile_cache/torch_aot_compile/211a18a10aaa2c392edf4126531aa0acf7086ccf2a531ee8f9100ff8e0f4db3f",
+      "vllm/torch_compile_cache/torch_aot_compile/52e11b6d3f62a25d8ffcaae604f135495a36659d80bddbdf4a5b6aa68589ec44"
+    ]
+  }
+}

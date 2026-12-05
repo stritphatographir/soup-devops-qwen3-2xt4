@@ -1,0 +1,77 @@
+{
+  "arm": "submit-8b-v6",
+  "model": "8b",
+  "load_seed": 1,
+  "published": 202.7,
+  "public_correct": 220,
+  "requests": 1093,
+  "errors": 0,
+  "good_per_min": {
+    "S1": 163.75,
+    "S2": 6.4,
+    "S3": 14.8,
+    "S4": 132.5
+  },
+  "good": {
+    "S1": 655,
+    "S2": 64,
+    "S3": 74,
+    "S4": 265
+  },
+  "token_count_mismatches": 0,
+  "ready_s": 425.2,
+  "gpu_util": {
+    "S1": {
+      "samples": [
+        245,
+        245
+      ],
+      "mean_percent": [
+        98.1,
+        98.1
+      ],
+      "both_at_least_50_percent": true
+    },
+    "S2": {
+      "samples": [
+        114,
+        114
+      ],
+      "mean_percent": [
+        99.5,
+        99.5
+      ],
+      "both_at_least_50_percent": true
+    },
+    "S3": {
+      "samples": [
+        300,
+        300
+      ],
+      "mean_percent": [
+        94.7,
+        94.7
+      ]
+    },
+    "S4": {
+      "samples": [
+        121,
+        121
+      ],
+      "mean_percent": [
+        97.0,
+        97.2
+      ],
+      "both_at_least_50_percent": true
+    }
+  },
+  "api_checks_passed": 6,
+  "runtime_hashes_checked": 12,
+  "ready_from_notebook_start_s": 437.2,
+  "humming_ranks": [
+    "0",
+    "1"
+  ],
+  "draft_tensor_parallel_size": 1,
+  "max_num_batched_tokens": 4096
+}

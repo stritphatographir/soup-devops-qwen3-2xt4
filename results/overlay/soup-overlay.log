@@ -1,0 +1,23 @@
+[{"stream_name":"stdout","time":182.92241646,"data":"pip rc 0 secs 182 you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.92247687,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.2.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.922484483,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.92248871,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.92249228,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.922495816,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.922499411,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.922503097,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":182.922506706,"data":"\n"}
+,{"stream_name":"stdout","time":182.940309943,"data":"192 added 21 removed\n"}
+,{"stream_name":"stderr","time":182.953529501,"data":"tar: Removing leading `/' from member names\n"}
+,{"stream_name":"stderr","time":182.955022363,"data":"tar: Removing leading `/' from hard link targets\n"}
+,{"stream_name":"stdout","time":253.207295076,"data":"tar secs 70 -rw-r--r-- 1 root root 12205393920 Dec  3 02:29 /kaggle/working/overlay.tar\n"}
+,{"stream_name":"stdout","time":253.207366378,"data":"\n"}
+,{"stream_name":"stdout","time":262.50463208,"data":"0.34.0 2.14.0+cu130 0.7.3\n"}
+,{"stream_name":"stdout","time":262.504665911,"data":"\n"}
+,{"stream_name":"stderr","time":264.621617029,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":264.621645082,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":264.81484727,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":264.814868483,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":265.738043914,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":266.66735575,"data":"[NbConvertApp] Writing 283750 bytes to __results__.html\n"}
+]

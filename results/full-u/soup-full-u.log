@@ -1,0 +1,26 @@
+[{"stream_name":"stdout","time":1.645523456,"data":"LOG {\"step\": \"cfg\", \"cfg\": {\"setup\": [], \"engines\": [{\"name\": \"serve\", \"port\": 8000, \"cmd\": \"python $(dirname $(find /kaggle/input -name serve.py | head -1))/serve.py --preset 8b\"}], \"router\": null, \"quality\": false}, \"t\": 0.6}\n"}
+,{"stream_name":"stdout","time":311.914850066,"data":"LOG {\"step\": \"engines_ready\", \"t\": 310.8}\n"}
+,{"stream_name":"stdout","time":311.91489463,"data":"LOG {\"step\": \"ready\", \"secs\": 310.8, \"t\": 310.8}\n"}
+,{"stream_name":"stdout","time":322.488096141,"data":"LG Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":345.90348471,"data":"LG data: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\n"}
+,{"stream_name":"stdout","time":345.948005385,"data":"LG == S3: window 300 s\n"}
+,{"stream_name":"stdout","time":649.321193978,"data":"LG    S3: 46 requests, {'ok': 46}, took 303 s\n"}
+,{"stream_name":"stdout","time":654.327195558,"data":"LG == S1: window 240 s\n"}
+,{"stream_name":"stdout","time":906.843243521,"data":"LG    S1: 481 requests, {'ok': 481}, took 253 s\n"}
+,{"stream_name":"stdout","time":911.864583703,"data":"LG == S2: window 600 s\n"}
+,{"stream_name":"stdout","time":1049.870331958,"data":"LG    S2: 64 requests, {'ok': 64}, took 138 s\n"}
+,{"stream_name":"stdout","time":1054.904504428,"data":"LG == S4: window 120 s\n"}
+,{"stream_name":"stdout","time":1179.972284326,"data":"LG    S4: 204 requests, {'ok': 204}, took 125 s\n"}
+,{"stream_name":"stdout","time":1185.009546729,"data":"LG saved /kaggle/working/run.json; now: python score.py --run /kaggle/working/run.json\n"}
+,{"stream_name":"stdout","time":1190.238437648,"data":"LOG {\"step\": \"loadgen\", \"rc\": 0, \"tail\": \"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\\ndata: 22298 dialogs, 1038 S3 prompts, 6404 S4 prompts, 375 documents\\n== S3: window 300 s\\n   S3: 46 requests, {'ok': 46}, took 303 s\\n== S1: window 240 s\\n   S1: 481 requests, {'ok': 481}, took 253 s\\n== S2: window 600 s\\n   S2: 64 requests, {'ok': 64}, took 138 s\\n== S4: window 120 s\\n   S4: 204 requests, {'ok': 204}, took 125 s\\nsaved /kaggle/working/run.json; now: python score.py --run /kaggle/working/run.json\\n\", \"t\": 1189.1}\n"}
+,{"stream_name":"stdout","time":1190.283123033,"data":"LOG {\"step\": \"gpu_util\", \"util\": {\"S1_gpu0\": 96.8, \"S1_gpu1\": 96.8, \"S2_gpu0\": 98.0, \"S2_gpu1\": 98.3, \"S3_gpu0\": 88.8, \"S3_gpu1\": 89.4, \"S4_gpu0\": 95.9, \"S4_gpu1\": 95.6}, \"t\": 1189.2}\n"}
+,{"stream_name":"stdout","time":1190.674281694,"data":"LOG {\"step\": \"sh\", \"cmd\": \"cd /kaggle/working \u0026\u0026 python /kaggle/input/datasets/tukhtakhunovamir/soup-tools/score.py --run /kaggle/working/run.json  --baseline /kaggle/input/datasets/tukhtakhunovamir/soup-tools/baseline.json \u003e /kaggle/working/score.txt 2\u003e\u00261; cat /kaggle/working/score.txt\", \"rc\": 0, \"secs\": 0.4, \"tail\": \"     requests   good  good/min  errors   TTFT p50/p95, s   TPOT p50/p95, ms  E2E p50, s\\nS1        481    449    112.25       0     0.32/1.45            66/71              16.2\\nS2         64     64      6.40       0    68.01/129.18         147/307             79.3\\nS3         46     45      9.00       0     0.24/0.30            13/15               6.8\\nS4        204    198     99.00       0     0.34/0.59            78/93              21.6\\nS1: 112.25 good/min vs 54.50 for the baseline -\u003e x2.06\\nS2: 6.40 good/min vs 3.30 for the baseline -\u003e x1.94\\nS3: 9.00 good/min vs 2.20 for the baseline -\u003e x4.09\\nS4: 99.00 good/min vs 55.00 for the baseline -\u003e x1.80\\nerrors E = 0.0%; quality: not checked\\nSCORE: +126.5 (pass threshold +20)\\n\", \"t\": 1189.6}\n"}
+,{"stream_name":"stdout","time":1202.296337184,"data":"LOG {\"step\": \"sh\", \"cmd\": \"tar czf /kaggle/working/caches.tgz -C /root/.cache flashinfer vllm 2\u003e\u00261 | tail -2; ls -la /kaggle/working/caches.tgz; du -sh /root/.cache/vllm /root/.cache/flashinfer\", \"rc\": 0, \"secs\": 11.6, \"tail\": \"-rw-r--r-- 1 root root 58827004 Dec  3 21:45 /kaggle/working/caches.tgz\\n346M\\t/root/.cache/vllm\\n15M\\t/root/.cache/flashinfer\\n\", \"t\": 1201.2}\n"}
+,{"stream_name":"stdout","time":1202.296427985,"data":"LOG {\"step\": \"done\", \"t\": 1201.2}\n"}
+,{"stream_name":"stderr","time":1204.690877713,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1204.690915098,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1204.949367986,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1204.949396396,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1206.028009656,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1207.209764713,"data":"[NbConvertApp] Writing 307233 bytes to __results__.html\n"}
+]

@@ -1,0 +1,4 @@
+{"step": "cand_start", "rc": 0}
+{"tag": "cand", "seed": 1, "res": ["{\"quality_acc\": 0.756, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.95, \"cruxeval\": 0.6566666666666666, \"triviaqa\": 0.5966666666666667}}"], "err": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+{"tag": "cand", "seed": 2, "res": ["{\"quality_acc\": 0.761, \"n\": 1000, \"by_source\": {\"gsm8k\": 0.955, \"cruxeval\": 0.7166666666666667, \"triviaqa\": 0.5466666666666666}}"], "err": ""}
+{"step": "base_fail"}

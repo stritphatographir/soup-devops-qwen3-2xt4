@@ -1,0 +1,15 @@
+{
+ "setup": [
+  "pip install -q vllm==0.34.0 aiohttp pyarrow 2>&1 | tail -2",
+  "python -c \"from huggingface_hub import snapshot_download as s; s('JunHowie/Qwen3-8B-GPTQ-Int8', revision='e131f54dea2ba1f99bbee218f75548ed00646cb9', local_dir='/tmp/models/int8', allow_patterns=['*.json','*.safetensors','*.txt','tokenizer*','*.model','*.jinja'])\""
+ ],
+ "engines": [
+  {
+   "name": "tp2",
+   "port": 8001,
+   "cmd": "vllm serve /tmp/models/int8 --served-model-name qwen3-8b --dtype half --max-model-len 8192 --attention-backend TRITON_ATTN --gpu-memory-utilization 0.94 -tp 2"
+  }
+ ],
+ "router": "--backends tp2=http://127.0.0.1:8001 --policy single --queue-order sjf --long-chars 8000 --long-prefills 2",
+ "quality": true
+}

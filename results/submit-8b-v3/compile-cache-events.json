@@ -1,0 +1,18 @@
+[
+  {
+    "rank": 1,
+    "message": "[backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/a845a050701e095ce80a40f4ad9d80114f5b0ee1ed9e572de30cb74307d0db5b/rank_1_0/model"
+  },
+  {
+    "rank": 0,
+    "message": "[backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/a845a050701e095ce80a40f4ad9d80114f5b0ee1ed9e572de30cb74307d0db5b/rank_0_0/model"
+  },
+  {
+    "rank": 0,
+    "message": "[eagle_head] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292/rank_0_0/model"
+  },
+  {
+    "rank": 1,
+    "message": "[eagle_head] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/953773bd48f32f38b256e4d84a84d6583a8f32f5b2fd867c7e876b03a944f292/rank_1_0/model"
+  }
+]

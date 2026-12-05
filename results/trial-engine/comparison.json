@@ -1,0 +1,409 @@
+[
+  {
+    "arm": "autoround+draft-under-load",
+    "model": "8b",
+    "load_seed": 1,
+    "published": 177.988,
+    "public_correct": 217,
+    "requests": 1008,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 150.25,
+      "S2": 6.4,
+      "S3": 12.0,
+      "S4": 124.0
+    },
+    "good": {
+      "S1": 601,
+      "S2": 64,
+      "S3": 60,
+      "S4": 248
+    },
+    "ready_s": 386.6,
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          245,
+          245
+        ],
+        "mean_percent": [
+          98.2,
+          98.1
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          122,
+          122
+        ],
+        "mean_percent": [
+          98.3,
+          98.5
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          95.3,
+          95.1
+        ]
+      },
+      "S4": {
+        "samples": [
+          121,
+          121
+        ],
+        "mean_percent": [
+          97.3,
+          97.3
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "cache-only",
+    "model": "8b",
+    "load_seed": 1,
+    "published": 128.035,
+    "public_correct": 227,
+    "requests": 785,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 109.25,
+      "S2": 6.4,
+      "S3": 9.8,
+      "S4": 98.5
+    },
+    "good": {
+      "S1": 437,
+      "S2": 64,
+      "S3": 49,
+      "S4": 197
+    },
+    "ready_s": 110.2,
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          252,
+          252
+        ],
+        "mean_percent": [
+          97.9,
+          97.9
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          141,
+          141
+        ],
+        "mean_percent": [
+          98.7,
+          98.6
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          96.0,
+          96.2
+        ]
+      },
+      "S4": {
+        "samples": [
+          124,
+          124
+        ],
+        "mean_percent": [
+          97.0,
+          97.0
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "control",
+    "model": "8b",
+    "load_seed": 1,
+    "published": 128.035,
+    "public_correct": 224,
+    "requests": 785,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 109.25,
+      "S2": 6.4,
+      "S3": 9.8,
+      "S4": 98.5
+    },
+    "good": {
+      "S1": 437,
+      "S2": 64,
+      "S3": 49,
+      "S4": 197
+    },
+    "ready_s": 165.9,
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          252,
+          252
+        ],
+        "mean_percent": [
+          97.6,
+          97.6
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          141,
+          141
+        ],
+        "mean_percent": [
+          98.9,
+          99.1
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          96.3,
+          96.3
+        ]
+      },
+      "S4": {
+        "samples": [
+          124,
+          124
+        ],
+        "mean_percent": [
+          96.9,
+          96.9
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "custom-collective",
+    "model": "8b",
+    "load_seed": 1,
+    "published": 130.651,
+    "public_correct": 224,
+    "requests": 791,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 110.0,
+      "S2": 6.4,
+      "S3": 10.2,
+      "S4": 99.0
+    },
+    "good": {
+      "S1": 440,
+      "S2": 64,
+      "S3": 51,
+      "S4": 198
+    },
+    "ready_s": 95.6,
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          251,
+          251
+        ],
+        "mean_percent": [
+          97.6,
+          97.7
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          140,
+          140
+        ],
+        "mean_percent": [
+          99.2,
+          99.2
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          301,
+          301
+        ],
+        "mean_percent": [
+          96.5,
+          96.5
+        ]
+      },
+      "S4": {
+        "samples": [
+          124,
+          124
+        ],
+        "mean_percent": [
+          97.0,
+          97.0
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "mixed-blocks+draft-under-load",
+    "model": "8b",
+    "load_seed": 1,
+    "published": 174.732,
+    "public_correct": 220,
+    "requests": 999,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 149.5,
+      "S2": 6.4,
+      "S3": 11.6,
+      "S4": 122.0
+    },
+    "good": {
+      "S1": 598,
+      "S2": 64,
+      "S3": 58,
+      "S4": 244
+    },
+    "ready_s": 664.3,
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          245,
+          245
+        ],
+        "mean_percent": [
+          97.6,
+          97.6
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          125,
+          125
+        ],
+        "mean_percent": [
+          98.5,
+          98.7
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          302,
+          302
+        ],
+        "mean_percent": [
+          95.4,
+          95.8
+        ]
+      },
+      "S4": {
+        "samples": [
+          121,
+          121
+        ],
+        "mean_percent": [
+          97.0,
+          97.2
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  },
+  {
+    "arm": "mixed-gates",
+    "model": "8b",
+    "load_seed": 1,
+    "published": 137.519,
+    "public_correct": 220,
+    "requests": 817,
+    "errors": 0,
+    "good_per_min": {
+      "S1": 113.5,
+      "S2": 6.4,
+      "S3": 10.8,
+      "S4": 102.5
+    },
+    "good": {
+      "S1": 454,
+      "S2": 64,
+      "S3": 54,
+      "S4": 205
+    },
+    "ready_s": 720.5,
+    "practice": {
+      "37": {
+        "correct": 739
+      }
+    },
+    "gpu_util": {
+      "S1": {
+        "samples": [
+          251,
+          251
+        ],
+        "mean_percent": [
+          97.8,
+          97.8
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S2": {
+        "samples": [
+          133,
+          133
+        ],
+        "mean_percent": [
+          98.6,
+          98.7
+        ],
+        "both_at_least_50_percent": true
+      },
+      "S3": {
+        "samples": [
+          303,
+          303
+        ],
+        "mean_percent": [
+          95.9,
+          96.2
+        ]
+      },
+      "S4": {
+        "samples": [
+          127,
+          127
+        ],
+        "mean_percent": [
+          96.8,
+          96.7
+        ],
+        "both_at_least_50_percent": true
+      }
+    }
+  }
+]

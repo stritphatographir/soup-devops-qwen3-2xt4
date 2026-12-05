@@ -1,0 +1,37 @@
+[
+ {
+  "name": "c0",
+  "serve_args": "--preset 8b",
+  "benches": [
+   "lg:S1,S4"
+  ]
+ },
+ {
+  "name": "b8k",
+  "serve_args": "--preset 8b --engine-args '--max-num-batched-tokens 8192'",
+  "benches": [
+   "lg:S1,S4"
+  ]
+ },
+ {
+  "name": "b4k",
+  "serve_args": "--preset 8b --engine-args '--max-num-batched-tokens 4096'",
+  "benches": [
+   "lg:S1,S4"
+  ]
+ },
+ {
+  "name": "async",
+  "serve_args": "--preset 8b --engine-args '--async-scheduling'",
+  "benches": [
+   "lg:S1,S4"
+  ]
+ },
+ {
+  "name": "g128",
+  "serve_args": "--preset 8b --engine-args '--max-num-seqs 64 --compilation-config.max_cudagraph_capture_size 128'",
+  "benches": [
+   "lg:S1,S4"
+  ]
+ }
+]
