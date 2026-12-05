@@ -1,2 +1,0 @@
-{"id": "tukhtakhunovamir/soup-full-c", "title": "soup-full-c", "code_file": "fullrun.py", "language": "python", "kernel_type": "script",
- "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4", "dataset_sources": ["tukhtakhunovamir/soup-tools"], "competition_sources": [], "kernel_sources": []}

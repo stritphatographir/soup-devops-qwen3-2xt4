@@ -18,3 +18,11 @@ bench/competitor_radar.py
 # Local scratch notebooks
 local-notebook-review-test.ipynb
 .DS_Store
+
+# Working files not part of the public solution
+submission/
+kaggle/*
+!kaggle/overlay/
+!kaggle/wheels/
+!kaggle/submit_8b/
+!kaggle/submit_30b/
